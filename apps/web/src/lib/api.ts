@@ -1,4 +1,4 @@
-export const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+export const API_URL = process.env.NEXT_PUBLIC_API_URL || "";
 
 export type Card = {
   id: string;
@@ -41,7 +41,19 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 export function assetUrl(path?: string | null) {
   if (!path) return "/assets/images/bg-palm-leaf.jpg";
   if (path.startsWith("http")) return path;
-  return `${API_URL}${path}`;
+  return path.startsWith("/") ? path : `/${path}`;
+}
+
+const BOOKMARKS_KEY = "ww.bookmarks";
+const PROGRESS_KEY = "ww.progress";
+
+function localBookmarkIds(): string[] {
+  if (typeof window === "undefined") return [];
+  try {
+    return JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || "[]");
+  } catch {
+    return [];
+  }
 }
 
 export const api = {
@@ -55,18 +67,49 @@ export const api = {
   search: (q: string) => request<{ items: Card[] }>(`/v1/search?q=${encodeURIComponent(q)}`),
   topics: () => request<{ items: { id: string; name_en: string; name_ta?: string; name_hi?: string }[] }>(`/v1/topics`),
   guest: () => request<{ token: string }>(`/v1/guest/session`, { method: "POST" }),
-  bookmarks: (token: string) => request<{ items: Card[] }>(`/v1/bookmarks`, { headers: { Authorization: `Bearer ${token}` } }),
-  addBookmark: (token: string, passage_id: string) =>
-    request(`/v1/bookmarks`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ passage_id }) }),
-  removeBookmark: (token: string, passage_id: string) =>
-    request(`/v1/bookmarks/${passage_id}`, { method: "DELETE", headers: { Authorization: `Bearer ${token}` } }),
-  progress: (token: string, passage_id: string) =>
-    request(`/v1/progress`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ passage_id }) }),
+  bookmarks: async (token: string) => {
+    if (!API_URL && typeof window !== "undefined") {
+      const ids = localBookmarkIds();
+      const items = await Promise.all(ids.map((id) => request<Card>(`/v1/passages/${id}`)));
+      return { items };
+    }
+    return request<{ items: Card[] }>(`/v1/bookmarks`, { headers: { Authorization: `Bearer ${token}` } });
+  },
+  addBookmark: async (token: string, passage_id: string) => {
+    if (!API_URL && typeof window !== "undefined") {
+      const ids = new Set(localBookmarkIds());
+      ids.add(passage_id);
+      localStorage.setItem(BOOKMARKS_KEY, JSON.stringify([...ids]));
+      return { ok: true };
+    }
+    return request(`/v1/bookmarks`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ passage_id }) });
+  },
+  removeBookmark: async (token: string, passage_id: string) => {
+    if (!API_URL && typeof window !== "undefined") {
+      localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(localBookmarkIds().filter((id) => id !== passage_id)));
+      return { ok: true };
+    }
+    return request(`/v1/bookmarks/${passage_id}`, { method: "DELETE", headers: { Authorization: `Bearer ${token}` } });
+  },
+  progress: async (token: string, passage_id: string) => {
+    if (!API_URL && typeof window !== "undefined") {
+      localStorage.setItem(PROGRESS_KEY, passage_id);
+      return { ok: true };
+    }
+    return request(`/v1/progress`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ passage_id }) });
+  },
   feedback: (token: string, passage_id: string) =>
     request(`/v1/feedback`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ passage_id, helpful: true }) }),
   preferences: (token: string, payload: Record<string, unknown>) =>
     request(`/v1/preferences`, { method: "POST", headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify(payload) }),
-  me: (token: string) => request<{ progress?: { ordinal: number; passage_id: string } | null }>(`/v1/me`, { headers: { Authorization: `Bearer ${token}` } }),
+  me: async (token: string) => {
+    if (!API_URL && typeof window !== "undefined") {
+      const passage_id = localStorage.getItem(PROGRESS_KEY);
+      const ordinal = passage_id?.startsWith("tk.") ? Number(passage_id.slice(3)) : null;
+      return { progress: passage_id && ordinal ? { passage_id, ordinal } : null };
+    }
+    return request<{ progress?: { ordinal: number; passage_id: string } | null }>(`/v1/me`, { headers: { Authorization: `Bearer ${token}` } });
+  },
   share: (id: string) => request<{ title: string; text: string; url_path: string; card: Card }>(`/v1/share/${id}`),
 };
 

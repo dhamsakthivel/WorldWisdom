@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { API_URL, assetUrl, type Card } from "@/lib/api";
+import { catalogPassage } from "@/lib/catalog";
 
 async function load(id: string): Promise<Card | null> {
+  if (!API_URL) return catalogPassage(id);
   const response = await fetch(`${API_URL}/v1/passages/${id}`, { cache: "no-store" });
-  if (!response.ok) return null;
+  if (!response.ok) return catalogPassage(id);
   return response.json();
 }
 
