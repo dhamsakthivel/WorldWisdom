@@ -74,11 +74,11 @@ def get_passage(passage_id: str, lang: str = "en", db: Session = Depends(get_db)
 
 
 @router.get("/v1/passages/{passage_id}/study")
-def study(passage_id: str, db: Session = Depends(get_db)):
+def study(passage_id: str, lang: str = "en", db: Session = Depends(get_db)):
     passage = db.get(Passage, passage_id)
     if not passage or passage.publication_status != "published":
         raise HTTPException(status_code=404, detail="Passage not found")
-    card = serialize_card(db, passage)
+    card = serialize_card(db, passage, lang)
     from app.models import Interpretation, PassageRelation
 
     interpretations = db.scalars(
@@ -93,49 +93,47 @@ def study(passage_id: str, db: Session = Depends(get_db)):
         if rel and rel.publication_status == "published":
             related.append({"id": rel.id, "stable_ref": rel.stable_ref, "original_text": rel.original_text})
     kinds = {row.kind: row for row in interpretations}
-    return {
-        "passage": card,
-        "sections": [
+    related_ids = set(card.get("related_passage_ids") or [])
+    if related_ids:
+        related = [item for item in related if item["id"] in related_ids] or related
+        for rid in related_ids:
+            if not any(item["id"] == rid for item in related):
+                rel = db.get(Passage, rid)
+                if rel and rel.publication_status == "published":
+                    related.append({"id": rel.id, "stable_ref": rel.stable_ref, "original_text": rel.original_text})
+    sections = [
+        {"id": "quick", "source_kind": "editorial", "body": card.get("headline")},
+        {"id": "meaning", "source_kind": "editorial", "body": (card.get("simple_meaning") or {}).get("body")},
+        {"id": "core", "source_kind": "editorial", "body": card.get("core_message")},
+        {"id": "original", "source_kind": "quotation", "body": passage.original_text},
+        {"id": "translation", "source_kind": "translation", "items": card["translations"]},
+        {"id": "related", "source_kind": "quotation", "items": related},
+    ]
+    if card.get("optional_modern_example"):
+        sections.append(
+            {
+                "id": "modern",
+                "source_kind": "editorial",
+                "body": card.get("optional_modern_example"),
+                "provenance": "Editorial reflection, not a translation",
+            }
+        )
+    if card.get("practical_takeaway"):
+        sections.append({"id": "action", "source_kind": "editorial", "body": card.get("practical_takeaway")})
+    if card.get("visual_status") != "approved_pilot":
+        sections = [
             {"id": "original", "source_kind": "quotation", "body": passage.original_text},
             {"id": "translation", "source_kind": "translation", "items": card["translations"]},
-            {
-                "id": "meaning",
-                "source_kind": kinds["simple_meaning"].source_kind if "simple_meaning" in kinds else "translation",
-                "body": kinds["simple_meaning"].body if "simple_meaning" in kinds else None,
-                "provenance": kinds["simple_meaning"].provenance if "simple_meaning" in kinds else None,
-            },
-            {
-                "id": "context",
-                "source_kind": "editorial",
-                "body": kinds["context"].body if "context" in kinds else None,
-            },
-            {
-                "id": "expressions",
-                "source_kind": "editorial",
-                "body": kinds["expressions"].body if "expressions" in kinds else None,
-            },
-            {
-                "id": "alternatives",
-                "source_kind": "translation",
-                "items": card["translations"],
-            },
             {"id": "related", "source_kind": "quotation", "items": related},
             {
-                "id": "relevance",
+                "id": "meaning",
                 "source_kind": "editorial",
-                "body": kinds["relevance"].body if "relevance" in kinds else None,
+                "body": "A reviewed modern-language explanation for this teaching is still in editorial review.",
             },
-            {
-                "id": "reflection",
-                "source_kind": "editorial",
-                "body": kinds["reflection"].body if "reflection" in kinds else None,
-            },
-            {
-                "id": "action",
-                "source_kind": "editorial",
-                "body": kinds["action"].body if "action" in kinds else None,
-            },
-        ],
+        ]
+    return {
+        "passage": card,
+        "sections": sections,
         "disclaimer": "Original quotations, translations, and World Wisdom editorial reflections are labeled separately.",
     }
 
@@ -183,27 +181,29 @@ def chapters(work_id: str, db: Session = Depends(get_db)):
 
 
 @router.get("/v1/chapters/{chapter_id}/passages")
-def chapter_passages(chapter_id: str, db: Session = Depends(get_db)):
+def chapter_passages(chapter_id: str, lang: str = "en", db: Session = Depends(get_db)):
     rows = db.scalars(
         select(Passage)
         .where(Passage.chapter_id == chapter_id, Passage.publication_status == "published")
         .order_by(Passage.ordinal)
     ).all()
-    return {"items": [serialize_card(db, row) for row in rows]}
+    return {"items": [serialize_card(db, row, lang) for row in rows]}
 
 
 @router.get("/v1/search")
-def search(q: str = Query(min_length=1), db: Session = Depends(get_db)):
+def search(q: str = Query(min_length=1), lang: str = "en", db: Session = Depends(get_db)):
     like = f"%{q}%"
-    rows = db.scalars(
-        select(Passage)
-        .where(
-            Passage.publication_status == "published",
-            or_(Passage.original_text.ilike(like), Passage.stable_ref.ilike(like)),
-        )
-        .order_by(Passage.ordinal)
-        .limit(30)
-    ).all()
+    rows = list(
+        db.scalars(
+            select(Passage)
+            .where(
+                Passage.publication_status == "published",
+                or_(Passage.original_text.ilike(like), Passage.stable_ref.ilike(like)),
+            )
+            .order_by(Passage.ordinal)
+            .limit(30)
+        ).all()
+    )
     if not rows:
         from app.models import Translation
 
@@ -212,7 +212,30 @@ def search(q: str = Query(min_length=1), db: Session = Depends(get_db)):
         ).all()
         rows = [db.get(Passage, pid) for pid in trans_ids]
         rows = [row for row in rows if row]
-    return {"query": q, "items": [serialize_card(db, row) for row in rows]}
+    from app.visual import localized, pilot_map
+
+    needle = q.strip().lower()
+    seen = {row.id for row in rows}
+    for passage_id, item in pilot_map().items():
+        if passage_id in seen:
+            continue
+        blob = " ".join(
+            filter(
+                None,
+                [
+                    localized(item.get("headline"), lang),
+                    localized(item.get("simple_meaning"), lang),
+                    (item.get("headline") or {}).get("en"),
+                    (item.get("simple_meaning") or {}).get("en"),
+                ],
+            )
+        ).lower()
+        if needle and needle in blob:
+            passage = db.get(Passage, passage_id)
+            if passage and passage.publication_status == "published":
+                rows.append(passage)
+                seen.add(passage_id)
+    return {"query": q, "items": [serialize_card(db, row, lang) for row in rows[:30]]}
 
 
 @router.get("/v1/topics")

@@ -35,6 +35,7 @@ export function writePrefs(prefs: Partial<Prefs>) {
   localStorage.setItem(PREFS_KEY, JSON.stringify(next));
   document.documentElement.dataset.theme = next.theme;
   document.documentElement.lang = next.language;
+  window.dispatchEvent(new Event("ww-prefs"));
   return next;
 }
 

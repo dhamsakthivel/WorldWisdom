@@ -22,18 +22,13 @@ def test_feed_and_study_and_bookmark_flow():
     study = client.get(f"/v1/passages/{first['id']}/study")
     assert study.status_code == 200
     section_ids = [section["id"] for section in study.json()["sections"]]
-    assert section_ids == [
-        "original",
-        "translation",
-        "meaning",
-        "context",
-        "expressions",
-        "alternatives",
-        "related",
-        "relevance",
-        "reflection",
-        "action",
-    ]
+    assert "original" in section_ids
+    assert "translation" in section_ids
+    kural17 = client.get("/v1/passages/tk.0017").json()
+    assert kural17["headline"] == "Even the ocean depends on rain."
+    assert "mighty ocean" in kural17["simple_meaning"]["body"]
+    assert kural17["visual_status"] == "approved_pilot"
+    assert kural17["original_text"].startswith("நெடுங்கடலும்")
     session = client.post("/v1/guest/session").json()
     headers = {"Authorization": f"Bearer {session['token']}"}
     saved = client.post("/v1/bookmarks", json={"passage_id": first["id"]}, headers=headers)

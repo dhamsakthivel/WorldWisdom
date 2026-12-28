@@ -21,6 +21,23 @@ export type Card = {
   practical_application?: { body: string } | null;
   background_image?: string | null;
   share_path: string;
+  headline?: string | null;
+  core_message?: string | null;
+  practical_takeaway?: string | null;
+  optional_modern_example?: string | null;
+  visual_concept?: string | null;
+  visual_format?: "single" | "comparison" | "sequence" | "story" | "scenario" | "animation";
+  visual_asset_url?: string | null;
+  visual_asset_kind?: "passage_specific" | "curated_fallback";
+  visual_status?: "approved_pilot" | "pending_review";
+  visual_panels?: { label: { en: string; ta: string; hi: string }; image: string }[];
+  scenario?: {
+    prompt: { en: string; ta: string; hi: string };
+    choices: { label: { en: string; ta: string; hi: string }; result: { en: string; ta: string; hi: string } }[];
+  } | null;
+  related_passage_ids?: string[];
+  editorial_review_status?: string;
+  meaning_kind?: string;
 };
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
@@ -39,7 +56,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 export function assetUrl(path?: string | null) {
-  if (!path) return "/assets/images/bg-palm-leaf.jpg";
+  if (!path) return "/assets/images/bg-monsoon-fields.jpg";
   if (path.startsWith("http")) return path;
   return path.startsWith("/") ? path : `/${path}`;
 }
@@ -60,11 +77,14 @@ export const api = {
   feed: (params: Record<string, string>) =>
     request<{ items: Card[]; next_cursor: string | null }>(`/v1/feed?${new URLSearchParams(params)}`),
   passage: (id: string) => request<Card>(`/v1/passages/${id}`),
-  study: (id: string) => request<{ passage: Card; sections: StudySection[]; disclaimer: string }>(`/v1/passages/${id}/study`),
+  study: (id: string, lang = "en") =>
+    request<{ passage: Card; sections: StudySection[]; disclaimer: string }>(`/v1/passages/${id}/study?lang=${encodeURIComponent(lang)}`),
   works: () => request<{ items: WorkItem[] }>(`/v1/works`),
   chapters: (workId: string) => request<{ items: ChapterItem[] }>(`/v1/works/${workId}/chapters`),
-  chapterPassages: (chapterId: string) => request<{ items: Card[] }>(`/v1/chapters/${chapterId}/passages`),
-  search: (q: string) => request<{ items: Card[] }>(`/v1/search?q=${encodeURIComponent(q)}`),
+  chapterPassages: (chapterId: string, lang = "en") =>
+    request<{ items: Card[] }>(`/v1/chapters/${chapterId}/passages?lang=${encodeURIComponent(lang)}`),
+  search: (q: string, lang = "en") =>
+    request<{ items: Card[] }>(`/v1/search?q=${encodeURIComponent(q)}&lang=${encodeURIComponent(lang)}`),
   topics: () => request<{ items: { id: string; name_en: string; name_ta?: string; name_hi?: string }[] }>(`/v1/topics`),
   guest: () => request<{ token: string }>(`/v1/guest/session`, { method: "POST" }),
   bookmarks: async (token: string) => {

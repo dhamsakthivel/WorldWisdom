@@ -21,6 +21,11 @@ def ensure_extensions() -> None:
         connection.execute(text("CREATE EXTENSION IF NOT EXISTS pg_trgm"))
 
 
+def ensure_visual_schema() -> None:
+    with engine.begin() as connection:
+        connection.execute(text("ALTER TABLE content_cards ADD COLUMN IF NOT EXISTS visual_payload JSONB"))
+
+
 def get_db() -> Generator[Session, None, None]:
     db = SessionLocal()
     try:

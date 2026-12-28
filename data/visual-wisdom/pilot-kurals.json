@@ -1,0 +1,815 @@
+{
+  "collection": "thirukkural-visual-pilot-20",
+  "review_note": "Original Tamil is unchanged. English, Tamil, and Hindi explanations are World Wisdom editorial readings grounded in the public-domain Drew/Lazarus and Pope translations. Modern examples are labeled editorial reflections, not translations.",
+  "items": [
+    {
+      "id": "tk.0017",
+      "ordinal": 17,
+      "meaning_kind": "natural_phenomenon",
+      "visual_format": "sequence",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0011"],
+      "headline": {
+        "en": "Even the ocean depends on rain.",
+        "ta": "கடலும் மழையை நம்பியே வாழ்கிறது.",
+        "hi": "सागर भी वर्षा पर निर्भर है।"
+      },
+      "simple_meaning": {
+        "en": "If clouds take water from the sea without returning it as rain, even the mighty ocean loses its richness.",
+        "ta": "மேகம் கடலின் நீரை எடுத்து மழையாகத் திருப்பித் தராவிட்டால், பெருங்கடலின் வளமும் குறையும்.",
+        "hi": "यदि बादल समुद्र से जल लेकर उसे वर्षा के रूप में लौटाएँ नहीं, तो विशाल सागर की समृद्धि भी घट जाती है।"
+      },
+      "core_message": {
+        "en": "Nature depends on interconnected cycles.",
+        "ta": "இயற்கை ஒன்றோடொன்று இணைந்த சுழற்சிகளால் வாழ்கிறது.",
+        "hi": "प्रकृति आपस में जुड़े चक्रों पर निर्भर है।"
+      },
+      "practical_takeaway": {
+        "en": "A system stays rich only when what it gives is returned.",
+        "ta": "கொடுத்தது திரும்பி வந்தால்தான் ஒரு அமைப்பு வளமாக இருக்கும்.",
+        "hi": "कोई व्यवस्था तभी समृद्ध रहती है जब दिया गया लौटकर आए।"
+      },
+      "optional_modern_example": {
+        "en": "Protecting rivers, wetlands, and rainfall patterns keeps the wider water cycle alive.",
+        "ta": "ஆறு, சதுப்பு நிலம், மழை முறை ஆகியவற்றைக் காப்பது நீர்ச் சுழற்சியை உயிருடன் வைக்கும்.",
+        "hi": "नदियों, आर्द्रभूमियों और वर्षा-चक्र की रक्षा पूरे जल-चक्र को जीवित रखती है।"
+      },
+      "visual_concept": "Ocean evaporation rising into cloud, then rain returning water to the sea.",
+      "image_generation_prompt": "A realistic three-stage coastal scene with no text: left, seawater evaporating into mist above a deep blue ocean; center, a heavy rain cloud forming; right, rain falling back onto the same sea. Natural light, documentary photography, no people, no manuscript, no decorative border.",
+      "visual_asset_url": "/assets/visual/tk-0017.jpg",
+      "visual_panels": [
+        {"label": {"en": "The sea gives water", "ta": "கடல் நீர் தருகிறது", "hi": "सागर जल देता है"}, "image": "/assets/visual/tk-0017.jpg"},
+        {"label": {"en": "Clouds hold it", "ta": "மேகம் அதைத் தாங்குகிறது", "hi": "बादल उसे थामते हैं"}, "image": "/assets/visual/tk-0017.jpg"},
+        {"label": {"en": "Rain returns it", "ta": "மழை அதைத் திருப்புகிறது", "hi": "वर्षा उसे लौटाती है"}, "image": "/assets/visual/tk-0017.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0011",
+      "ordinal": 11,
+      "meaning_kind": "natural_phenomenon",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0017"],
+      "headline": {
+        "en": "Rain keeps the living world alive.",
+        "ta": "மழையே உலகை உயிருடன் வைக்கிறது.",
+        "hi": "वर्षा ही जीवित संसार को थामे रखती है।"
+      },
+      "simple_meaning": {
+        "en": "Life on earth continues because rain keeps falling, so rain itself is worthy of being called the food of life.",
+        "ta": "மழை தொடர்ந்து பெய்வதால்தான் உலகம் நிலைக்கிறது; அதனால் மழையை அமிழ்தம் என்று சொல்லலாம்.",
+        "hi": "संसार इसलिए चलता है क्योंकि वर्षा होती रहती है; इसीलिए वर्षा को जीवन का अमृत कहा गया है।"
+      },
+      "core_message": {
+        "en": "Rain is the condition that keeps life going.",
+        "ta": "உயிர்வாழ்க்கை தொடர மழை இன்றியமையாதது.",
+        "hi": "जीवन चलते रहने की शर्त वर्षा है।"
+      },
+      "practical_takeaway": {
+        "en": "Treat rainfall and stored water as shared necessities.",
+        "ta": "மழையையும் சேமித்த நீரையும் பொதுத் தேவையாகப் போற்றுங்கள்.",
+        "hi": "वर्षा और संचित जल को साझा आवश्यकता मानें।"
+      },
+      "optional_modern_example": {
+        "en": "A dry well in a farming village stops meals, work, and travel at the same time.",
+        "ta": "ஒரு விவசாய கிராமத்தில் கிணறு வறண்டால் உணவும் வேலையும் பயணமும் ஒன்றாக நிற்கும்.",
+        "hi": "किसी खेती वाले गाँव में कुआँ सूखते ही भोजन, काम और आवागमन एक साथ रुक जाते हैं।"
+      },
+      "visual_concept": "Rain falling on fields, a full well, and people drawing water.",
+      "image_generation_prompt": "Realistic monsoon rain over green fields beside a stone village well with clear water, wet earth, soft daylight, no text, no manuscript, no temple iconography.",
+      "visual_asset_url": "/assets/visual/tk-0011.jpg"
+    },
+    {
+      "id": "tk.0034",
+      "ordinal": 34,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0040"],
+      "headline": {
+        "en": "Virtue begins with a clean mind.",
+        "ta": "அறம் தூய மனதில் தொடங்குகிறது.",
+        "hi": "धर्म निर्मल मन से शुरू होता है।"
+      },
+      "simple_meaning": {
+        "en": "An act counts as virtue only when the mind behind it is free of stain; everything else is display.",
+        "ta": "மனதில் மாசு இல்லாமல் செய்யும் செயலே அறம்; மற்றவை வெளிப்பகட்டு.",
+        "hi": "कोई कर्म तभी धर्म है जब उसके पीछे का मन निष्कलंक हो; बाकी दिखावा है।"
+      },
+      "core_message": {
+        "en": "Inner motive decides whether an act is virtuous.",
+        "ta": "செயலின் மதிப்பை உள்நோக்கமே தீர்மானிக்கிறது.",
+        "hi": "कर्म का मूल्य उसके भीतरी उद्देश्य से तय होता है।"
+      },
+      "practical_takeaway": {
+        "en": "Before praising a good deed, ask what the doer wanted.",
+        "ta": "நல்ல செயலைப் பாராட்டும் முன், செய்தவரின் நோக்கத்தைக் கேளுங்கள்.",
+        "hi": "अच्छे काम की प्रशंसा से पहले कर्ता का उद्देश्य देखें।"
+      },
+      "optional_modern_example": {
+        "en": "A public donation made only for applause is not the same as quiet help given without an audience.",
+        "ta": "பாராட்டுக்காகச் செய்யும் பொது தானம், பார்வையாளர் இல்லாமல் செய்யும் அமைதியான உதவிக்குச் சமமல்ல.",
+        "hi": "तालियों के लिए किया गया सार्वजनिक दान, बिना दर्शक की शांत सहायता के समान नहीं है।"
+      },
+      "visual_concept": "Clear water in a bowl beside a clouded bowl, showing inner clarity.",
+      "image_generation_prompt": "Still-life photograph of two clay bowls on a plain wooden table: one holds perfectly clear water, the other holds muddy water. Soft window light, no text, no religious symbols, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0034.jpg"
+    },
+    {
+      "id": "tk.0072",
+      "ordinal": 72,
+      "meaning_kind": "relationship",
+      "visual_format": "comparison",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0081"],
+      "headline": {
+        "en": "Love treats even one's bones as shared.",
+        "ta": "அன்பு எலும்பையும் பிறருக்கு உரியதாக்கும்.",
+        "hi": "प्रेम अपनी हड्डियाँ तक दूसरों की मानता है।"
+      },
+      "simple_meaning": {
+        "en": "People without love keep everything for themselves; people with love regard even their bones as belonging to others.",
+        "ta": "அன்பில்லாதவர் எல்லாவற்றையும் தமக்கே வைத்துக்கொள்வர்; அன்புடையவர் எலும்பையும் பிறர்க்கு உரியதாக எண்ணுவர்.",
+        "hi": "प्रेमहीन लोग सब कुछ अपने लिए रखते हैं; प्रेमी अपनी हड्डियाँ तक दूसरों की मानते हैं।"
+      },
+      "core_message": {
+        "en": "Love turns private possession into shared care.",
+        "ta": "அன்பு சொந்த உடைமையைப் பகிர்ந்த அக்கறையாக மாற்றும்.",
+        "hi": "प्रेम निजी अधिकार को साझा देखभाल में बदल देता है।"
+      },
+      "practical_takeaway": {
+        "en": "Ask who else can be served by what you hold.",
+        "ta": "உங்களிடம் உள்ளதால் வேறு யாருக்கு உதவலாம் என்று கேளுங்கள்.",
+        "hi": "जो आपके पास है, उससे और किसकी सेवा हो सकती है, यह पूछें।"
+      },
+      "optional_modern_example": {
+        "en": "A sibling who shares the last of the household medicine is acting from love, not leftover surplus.",
+        "ta": "வீட்டில் மீதமுள்ள மருந்தைப் பகிரும் உடன்பிறப்பு, மிச்சத்தை அல்ல, அன்பைக் காட்டுகிறார்.",
+        "hi": "घर की बची दवा बाँटने वाला भाई-बहन अतिरिक्त नहीं, प्रेम दिखाता है।"
+      },
+      "visual_concept": "Two-panel contrast: a closed fist holding grain versus an open hand sharing bread.",
+      "image_generation_prompt": "A realistic two-panel photograph with no text: left, a closed fist clutching grain over an empty table; right, an open hand offering bread to another person's waiting hands. Warm indoor light, no faces required, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0072.jpg",
+      "visual_panels": [
+        {"label": {"en": "Without love: kept for oneself", "ta": "அன்பின்றி: தனக்கே", "hi": "प्रेम बिना: केवल अपने लिए"}, "image": "/assets/visual/tk-0072.jpg"},
+        {"label": {"en": "With love: given to others", "ta": "அன்புடன்: பிறருக்கு", "hi": "प्रेम सहित: दूसरों को"}, "image": "/assets/visual/tk-0072.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0081",
+      "ordinal": 81,
+      "meaning_kind": "relationship",
+      "visual_format": "story",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0072"],
+      "headline": {
+        "en": "A household is kept to welcome guests.",
+        "ta": "இல்வாழ்க்கை விருந்தினரை வரவேற்கவே.",
+        "hi": "घर इसलिए बसता है कि अतिथि का स्वागत हो।"
+      },
+      "simple_meaning": {
+        "en": "Keeping a home and saving goods has one aim: to receive guests with courtesy and do them kindness.",
+        "ta": "இல்லறம் நடத்திப் பொருள் சேர்ப்பதன் நோக்கம் விருந்தினரை உபசரித்து உதவுவதே.",
+        "hi": "घर चलाने और धन जोड़ने का उद्देश्य अतिथि का आदर और उनकी सहायता है।"
+      },
+      "core_message": {
+        "en": "Hospitality is the purpose of domestic life.",
+        "ta": "விருந்தோம்பலே இல்வாழ்க்கையின் நோக்கம்.",
+        "hi": "आतिथ्य ही गृहस्थ जीवन का प्रयोजन है।"
+      },
+      "practical_takeaway": {
+        "en": "Keep food and a seat ready for the person who arrives.",
+        "ta": "வருபவருக்கு உணவும் இருக்கையும் தயாராக வையுங்கள்.",
+        "hi": "आने वाले व्यक्ति के लिए भोजन और स्थान तैयार रखें।"
+      },
+      "optional_modern_example": {
+        "en": "A family that cooks an extra portion because a traveler may knock is practicing this household aim.",
+        "ta": "பயணி கதவைத் தட்டலாம் என்று கூடுதல் உணவு சமைக்கும் குடும்பம் இந்த இல்லற நோக்கை வாழ்கிறது.",
+        "hi": "यात्री द्वार खटखटा सकता है, इसलिए अतिरिक्त भोजन बनाने वाला परिवार इस गृह-उद्देश्य को जीता है।"
+      },
+      "visual_concept": "A modest home doorway with a prepared meal and an arriving guest.",
+      "image_generation_prompt": "Realistic evening scene at a modest South Indian home entrance: a simple meal set on a clean mat, a brass water vessel, and a traveler arriving at the open door. Warm lamp light, no text, no palace, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0081.jpg"
+    },
+    {
+      "id": "tk.0101",
+      "ordinal": 101,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0221"],
+      "headline": {
+        "en": "Help given unasked cannot be repaid.",
+        "ta": "கேளாமல் செய்த உதவிக்கு ஈடு இல்லை.",
+        "hi": "बिना माँगे की गई सहायता का मोल नहीं चुकता।"
+      },
+      "simple_meaning": {
+        "en": "A benefit given when nothing was received first is so great that even heaven and earth cannot equal it.",
+        "ta": "முன்பு பெறாத நிலையில் செய்யப்படும் உதவிக்கு வானமும் பூமியும் ஈடாகா.",
+        "hi": "जब पहले कुछ न मिला हो, तब की गई भलाई इतनी बड़ी है कि स्वर्ग और पृथ्वी भी उसकी बराबरी नहीं कर सकते।"
+      },
+      "core_message": {
+        "en": "Unprompted help stands outside ordinary exchange.",
+        "ta": "எதிர்பாராமல் வந்த உதவி சாதாரண பரிமாற்றத்திற்கு அப்பாற்பட்டது.",
+        "hi": "बिना अपेक्षा की सहायता साधारण लेन-देन से परे है।"
+      },
+      "practical_takeaway": {
+        "en": "Remember the help that arrived before anyone owed it.",
+        "ta": "யாரும் கடன்படாதபோது வந்த உதவியை நினைவில் வையுங்கள்.",
+        "hi": "वह सहायता याद रखें जो तब आई जब कोई ऋणी नहीं था।"
+      },
+      "optional_modern_example": {
+        "en": "A stranger who stops to lift a fallen rider owes nothing and still changes that person's day.",
+        "ta": "விழுந்தவரைத் தூக்கிவிடும் அந்நியர் எதற்கும் கடன்படவில்லை; ஆனாலும் அந்த நாளை மாற்றுகிறார்.",
+        "hi": "गिरे हुए व्यक्ति को उठाने वाला अजनबी किसी का ऋणी नहीं, फिर भी उस दिन को बदल देता है।"
+      },
+      "visual_concept": "A stranger helping someone lift a fallen bicycle on a quiet road.",
+      "image_generation_prompt": "Realistic photograph of one person helping another lift a fallen bicycle on a quiet rural road at dusk. No text, no logos, no manuscript, natural expressions.",
+      "visual_asset_url": "/assets/visual/tk-0101.jpg"
+    },
+    {
+      "id": "tk.0111",
+      "ordinal": 111,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "scenario",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0131"],
+      "headline": {
+        "en": "Fairness treats friend and foe alike.",
+        "ta": "நீதி நண்பரையும் பகைவரையும் ஒன்றாகப் பார்க்கும்.",
+        "hi": "न्याय मित्र और शत्रु को एक दृष्टि से देखता है।"
+      },
+      "simple_meaning": {
+        "en": "Equity means giving the same fair regard to enemies, strangers, and friends.",
+        "ta": "பகைவர், அயலார், நண்பர் ஆகிய மூவருக்கும் ஒரே நேர்மையான பார்வை தருவதே நடுவுநிலை.",
+        "hi": "समता यह है कि शत्रु, अपरिचित और मित्र तीनों को एक समान न्याय मिले।"
+      },
+      "core_message": {
+        "en": "Justice does not change with relationship.",
+        "ta": "உறவைப் பொறுத்து நீதி மாறக்கூடாது.",
+        "hi": "न्याय संबंध के अनुसार नहीं बदलना चाहिए।"
+      },
+      "practical_takeaway": {
+        "en": "Use one standard when you settle a dispute.",
+        "ta": "வழக்கைத் தீர்க்கும்போது ஒரே அளவுகோலைப் பயன்படுத்துங்கள்.",
+        "hi": "विवाद सुलझाते समय एक ही मापदंड रखें।"
+      },
+      "optional_modern_example": {
+        "en": "A manager who applies the same lateness rule to a favorite colleague and a difficult one is practicing equity.",
+        "ta": "பிடித்தவருக்கும் பிடிக்காதவருக்கும் ஒரே தாமத விதியைப் பயன்படுத்தும் மேலாளர் நடுவுநிலையைக் காட்டுகிறார்.",
+        "hi": "पसंदीदा और कठिन दोनों सहकर्मियों पर एक ही देरी-नियम लागू करने वाला प्रबंधक समता बरतता है।"
+      },
+      "visual_concept": "A balance scale weighing the same measure for three different people.",
+      "image_generation_prompt": "Realistic photograph of an old brass balance scale on a wooden table, both pans holding identical stone weights, three empty chairs of different styles around the table. No text, no courtroom drama, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0111.jpg",
+      "scenario": {
+        "prompt": {
+          "en": "Two workers arrive late. One is your friend. What does equity require?",
+          "ta": "இருவர் தாமதமாக வருகிறார்கள். ஒருவர் உங்கள் நண்பர். நடுவுநிலை என்ன கேட்கிறது?",
+          "hi": "दो कर्मचारी देर से आते हैं। एक आपका मित्र है। समता क्या माँगती है?"
+        },
+        "choices": [
+          {
+            "label": {"en": "Same rule for both", "ta": "இருவருக்கும் ஒரே விதி", "hi": "दोनों पर एक नियम"},
+            "result": {"en": "Equity keeps one standard for friend, stranger, and opponent.", "ta": "நண்பர், அயலார், எதிரி ஆகியோருக்கு ஒரே அளவுகோலே நடுவுநிலை.", "hi": "समता मित्र, अपरिचित और विरोधी पर एक मापदंड रखती है।"}
+          },
+          {
+            "label": {"en": "Excuse only the friend", "ta": "நண்பரை மட்டும் விட்டுவிடு", "hi": "केवल मित्र को छोड़ दें"},
+            "result": {"en": "That choice lets relationship rewrite fairness.", "ta": "இந்தத் தேர்வு உறவைக் கொண்டு நீதியை மாற்றுகிறது.", "hi": "यह चुनाव संबंध से न्याय को बदल देता है।"}
+          }
+        ]
+      }
+    },
+    {
+      "id": "tk.0131",
+      "ordinal": 131,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0111"],
+      "headline": {
+        "en": "Guard good conduct more than life.",
+        "ta": "ஒழுக்கத்தை உயிரினும் காக்க வேண்டும்.",
+        "hi": "सदाचार की रक्षा प्राण से भी अधिक करें।"
+      },
+      "simple_meaning": {
+        "en": "Right conduct brings true distinction, so it should be protected even more carefully than life itself.",
+        "ta": "ஒழுக்கம் மேன்மை தருவதால், அதை உயிரைவிடக் கவனமாகக் காக்க வேண்டும்.",
+        "hi": "सदाचार श्रेष्ठता देता है, इसलिए उसकी रक्षा जीवन से भी अधिक सावधानी से करनी चाहिए।"
+      },
+      "core_message": {
+        "en": "Character is worth more than mere survival.",
+        "ta": "வெறும் உயிர்வாழ்வைவிட ஒழுக்கமே உயர்ந்தது.",
+        "hi": "केवल जीवित रहने से अधिक मूल्य चरित्र का है।"
+      },
+      "practical_takeaway": {
+        "en": "Refuse a gain that would cost your integrity.",
+        "ta": "நேர்மையை இழக்கச் செய்யும் ஆதாயத்தை மறுங்கள்.",
+        "hi": "वह लाभ ठुकराएँ जो आपकी ईमानदारी छीन ले।"
+      },
+      "optional_modern_example": {
+        "en": "Declining a bribe that would save a contract keeps conduct intact when silence would be easier.",
+        "ta": "ஒப்பந்தத்தைக் காக்கும் லஞ்சத்தை மறுப்பது, மௌனம் எளிதாக இருந்தாலும் ஒழுக்கத்தைக் காக்கும்.",
+        "hi": "ठेका बचाने वाली रिश्वत ठुकराना, चुप रहना आसान होने पर भी आचरण बचाता है।"
+      },
+      "visual_concept": "A sealed letter and a closed purse left untouched on a desk.",
+      "image_generation_prompt": "Realistic photograph of a closed leather purse and a sealed envelope left untouched on a plain office desk, morning light, no text, no currency close-up that looks like a brand, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0131.jpg"
+    },
+    {
+      "id": "tk.0156",
+      "ordinal": 156,
+      "meaning_kind": "decision",
+      "visual_format": "comparison",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0161"],
+      "headline": {
+        "en": "Revenge lasts a day; patience lasts.",
+        "ta": "பழி ஒருநாள்; பொறுமை நீடிக்கும்.",
+        "hi": "बदला एक दिन; धैर्य टिकता है।"
+      },
+      "simple_meaning": {
+        "en": "The pleasure of striking back ends in a day; the honor of enduring lasts as long as the world.",
+        "ta": "பழிவாங்கும் இன்பம் ஒருநாளே; பொறுத்தவரின் புகழ் உலகம் உள்ளவரை நிற்கும்.",
+        "hi": "बदला लेने का सुख एक दिन रहता है; सहने वाले की प्रशंसा संसार रहने तक रहती है।"
+      },
+      "core_message": {
+        "en": "Patience outlives retaliation.",
+        "ta": "பழிக்குப் பழிக்கு மேல் பொறுமையே நீடிக்கும்.",
+        "hi": "प्रतिशोध से अधिक धैर्य टिकता है।"
+      },
+      "practical_takeaway": {
+        "en": "Pause before answering an injury in kind.",
+        "ta": "காயத்திற்குக் காயம் திருப்பும் முன் நில்லுங்கள்.",
+        "hi": "चोट का जवाब चोट से देने से पहले रुकें।"
+      },
+      "optional_modern_example": {
+        "en": "A sharp reply in a family argument feels satisfying tonight and is regretted at breakfast.",
+        "ta": "குடும்ப வாக்குவாதத்தில் கூர்மையான பதில் இரவில் இனிக்கும்; காலையில் வருந்த வைக்கும்.",
+        "hi": "पारिवारिक बहस में तीखा उत्तर रात को अच्छा लगता है और सुबह पछतावा बनता है।"
+      },
+      "visual_concept": "Two-panel contrast: a brief flash of anger versus a person waiting calmly through the night.",
+      "image_generation_prompt": "Realistic two-panel photograph with no text: left, a clenched jaw and overturned cup after a sudden quarrel; right, the same room later, cup set upright, a person sitting quietly by a window at dawn. No manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0156.jpg",
+      "visual_panels": [
+        {"label": {"en": "Retaliation: one day's heat", "ta": "பழி: ஒருநாள் சூடு", "hi": "बदला: एक दिन की गर्मी"}, "image": "/assets/visual/tk-0156.jpg"},
+        {"label": {"en": "Patience: lasting regard", "ta": "பொறுமை: நீடிக்கும் மதிப்பு", "hi": "धैर्य: टिकने वाला सम्मान"}, "image": "/assets/visual/tk-0156.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0161",
+      "ordinal": 161,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0156"],
+      "headline": {
+        "en": "A mind without envy is true conduct.",
+        "ta": "அழுக்காறில்லா மனமே ஒழுக்கம்.",
+        "hi": "ईर्ष्याहीन मन ही सच्चा आचरण है।"
+      },
+      "simple_meaning": {
+        "en": "A disposition free from envy should be valued as highly as propriety of conduct itself.",
+        "ta": "பொறாமை இல்லாத மன இயல்பை, நல்ல ஒழுக்கத்தைப் போலவே உயர்வாக மதிக்க வேண்டும்.",
+        "hi": "ईर्ष्या से मुक्त स्वभाव को सदाचार जितना ही मूल्य देना चाहिए।"
+      },
+      "core_message": {
+        "en": "Unenvying character is a form of discipline.",
+        "ta": "பொறாமையற்ற குணம் ஒருவகை ஒழுக்கம்.",
+        "hi": "ईर्ष्यारहित चरित्र भी एक अनुशासन है।"
+      },
+      "practical_takeaway": {
+        "en": "Let another person's gain stand without shrinking it.",
+        "ta": "மற்றவர் பெற்றதைச் சிறிதாக்காமல் அப்படியே ஏற்றுக்கொள்ளுங்கள்.",
+        "hi": "दूसरे की उपलब्धि को छोटा किए बिना स्वीकार करें।"
+      },
+      "optional_modern_example": {
+        "en": "Congratulating a colleague's promotion without searching for a flaw is freedom from envy in ordinary work.",
+        "ta": "சக ஊழியரின் பதவி உயர்வைக் குறை காணாமல் வாழ்த்துவது அன்றாடப் பணியில் அழுக்காறின்மை.",
+        "hi": "सहकर्मी की पदोन्नति में दोष ढूँढे बिना बधाई देना रोज़मर्रा के काम में ईर्ष्याहीनता है।"
+      },
+      "visual_concept": "One lamp lighting another lamp without losing its own flame.",
+      "image_generation_prompt": "Realistic close photograph of one lit clay oil lamp lighting a second clay lamp, both flames steady, dark background, no text, no temple crowd, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0161.jpg"
+    },
+    {
+      "id": "tk.0221",
+      "ordinal": 221,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "comparison",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0101"],
+      "headline": {
+        "en": "Real giving asks nothing back.",
+        "ta": "உண்மையான ஈகை பதிலைக் கேட்காது.",
+        "hi": "सच्चा दान बदले की माँग नहीं करता।"
+      },
+      "simple_meaning": {
+        "en": "Charity is a gift to someone who lacks; other gifts have the nature of an exchange that expects return.",
+        "ta": "இல்லாதவருக்குக் கொடுப்பதே ஈகை; மற்ற கொடைகள் பதிலை எதிர்பார்க்கும் பரிமாற்றம்.",
+        "hi": "दान उसी को देना है जिसके पास नहीं है; अन्य भेंटें बदले की अपेक्षा रखने वाला विनिमय हैं।"
+      },
+      "core_message": {
+        "en": "True giving serves need, not repayment.",
+        "ta": "உண்மையான கொடை தேவையைத் தீர்க்கும்; ஈட்டைத் தேடாது.",
+        "hi": "सच्चा दान आवश्यकता पूरी करता है, वापसी नहीं खोजता।"
+      },
+      "practical_takeaway": {
+        "en": "Give where the receiver cannot repay you.",
+        "ta": "பெறுபவர் திருப்பித் தர முடியாத இடத்தில் கொடுங்கள்.",
+        "hi": "वहाँ दें जहाँ लेने वाला चुका न सके।"
+      },
+      "optional_modern_example": {
+        "en": "Paying a stranger's clinic fee with no name attached is charity; a gift to a powerful patron is often an investment.",
+        "ta": "பெயர் சொல்லாமல் அந்நியரின் மருத்துவக் கட்டணம் செலுத்துவது ஈகை; செல்வாக்குள்ளவருக்குக் கொடுப்பது பெரும்பாலும் முதலீடு.",
+        "hi": "बिना नाम बताए अजनबी का इलाज चुकाना दान है; प्रभावशाली व्यक्ति को भेंट अक्सर निवेश होती है।"
+      },
+      "visual_concept": "Two-panel contrast: rice given to an empty bowl versus a gift placed before a wealthy host.",
+      "image_generation_prompt": "Realistic two-panel photograph with no text: left, cooked rice poured into a worn empty bowl held by work-worn hands; right, a wrapped gift set before a richly laid table. No logos, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0221.jpg",
+      "visual_panels": [
+        {"label": {"en": "Gift to need", "ta": "இல்லாதவருக்குக் கொடை", "hi": "अभाव को दान"}, "image": "/assets/visual/tk-0221.jpg"},
+        {"label": {"en": "Gift that seeks return", "ta": "பதில் தேடும் கொடை", "hi": "बदला चाहने वाली भेंट"}, "image": "/assets/visual/tk-0221.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0291",
+      "ordinal": 291,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0131"],
+      "headline": {
+        "en": "Truth is speech that harms no one.",
+        "ta": "தீங்கில்லாச் சொல்லே வாய்மை.",
+        "hi": "सत्य वह वाणी है जो किसी को चोट न दे।"
+      },
+      "simple_meaning": {
+        "en": "Truth means speaking words that carry not even a trace of harm to others.",
+        "ta": "பிறருக்குச் சிறிதளவும் தீமை இல்லாத சொற்களைப் பேசுவதே வாய்மை என்று சொல்லப்படும்.",
+        "hi": "सत्य वह है कि ऐसे शब्द कहे जाएँ जिनमें दूसरों के लिए लेशमात्र भी हानि न हो।"
+      },
+      "core_message": {
+        "en": "Honest speech still refuses to injure.",
+        "ta": "உண்மை பேச்சும் காயப்படுத்தாமல் இருக்க வேண்டும்.",
+        "hi": "सच्ची वाणी भी चोट पहुँचाने से इनकार करती है।"
+      },
+      "practical_takeaway": {
+        "en": "Before speaking, ask whether the words wound.",
+        "ta": "பேசும் முன், அச்சொல் காயப்படுத்துமா என்று கேளுங்கள்.",
+        "hi": "बोलने से पहले पूछें कि शब्द चोट तो नहीं देंगे।"
+      },
+      "optional_modern_example": {
+        "en": "Correcting a mistake in private can be truthful; announcing it to shame someone adds harm the correction did not need.",
+        "ta": "தவறைத் தனியே திருத்துவது உண்மை; அவமானப்படுத்த வெளியில் சொல்வது தேவையற்ற தீங்கு.",
+        "hi": "गलती को अकेले में सुधारना सत्य हो सकता है; अपमान के लिए सार्वजनिक करना अनावश्यक हानि है।"
+      },
+      "visual_concept": "A person speaking gently across a table while a harsh written note is set aside.",
+      "image_generation_prompt": "Realistic photograph of two people talking calmly across a wooden table, a crumpled harsh note pushed aside, soft daylight, no text, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0291.jpg"
+    },
+    {
+      "id": "tk.0311",
+      "ordinal": 311,
+      "meaning_kind": "decision",
+      "visual_format": "scenario",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0131"],
+      "headline": {
+        "en": "Do no harm, even for great wealth.",
+        "ta": "பெருஞ்செல்வத்திற்காகவும் தீங்கு செய்யாதே.",
+        "hi": "बड़े धन के लिए भी किसी को दुख न दें।"
+      },
+      "simple_meaning": {
+        "en": "People of clean spirit refuse to cause others sorrow, even if that sorrow would bring them status and riches.",
+        "ta": "மாசற்றவர், மேன்மை தரும் செல்வம் கிடைத்தாலும் பிறர்க்குத் துன்பம் செய்யார்.",
+        "hi": "निर्मल लोग दूसरों को दुख नहीं देते, भले ही उससे प्रतिष्ठा और धन मिल जाए।"
+      },
+      "core_message": {
+        "en": "Integrity refuses profit bought by harm.",
+        "ta": "தீங்கால் வரும் ஆதாயத்தை நேர்மை மறுக்கும்.",
+        "hi": "ईमानदारी हानि से खरीदा लाभ ठुकराती है।"
+      },
+      "practical_takeaway": {
+        "en": "Walk away from a gain that requires hurting someone.",
+        "ta": "ஒருவரைப் புண்படுத்தும் ஆதாயத்திலிருந்து விலகுங்கள்.",
+        "hi": "उस लाभ से हट जाएँ जो किसी को चोट पहुँचाए।"
+      },
+      "optional_modern_example": {
+        "en": "A seller who discloses a hidden defect loses a quick profit and keeps the buyer from harm.",
+        "ta": "மறைந்த குறையைச் சொல்லும் விற்பவர் விரைவு லாபத்தை இழந்தாலும் வாங்குபவரைக் காப்பாற்றுகிறார்.",
+        "hi": "छिपा दोष बताने वाला विक्रेता तेज़ लाभ खोता है और खरीदार को हानि से बचाता है।"
+      },
+      "visual_concept": "A merchant turning away from a heavy purse while a damaged tool remains visible.",
+      "image_generation_prompt": "Realistic market-stall photograph: a seller's hand pushing away a heavy cloth purse, a cracked metal tool left visible on the counter. No text, no brand marks, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0311.jpg",
+      "scenario": {
+        "prompt": {
+          "en": "A buyer will pay extra if you hide a defect. What does this teaching require?",
+          "ta": "குறையை மறைத்தால் வாங்குபவர் கூடுதலாகத் தருவார். இந்தக் குறள் என்ன கேட்கிறது?",
+          "hi": "दोष छिपाने पर खरीदार अधिक देगा। यह शिक्षा क्या माँगती है?"
+        },
+        "choices": [
+          {
+            "label": {"en": "Disclose the defect", "ta": "குறையைச் சொல்", "hi": "दोष बताएँ"},
+            "result": {"en": "The teaching refuses wealth that arrives through another person's sorrow.", "ta": "பிறர் துன்பத்தால் வரும் செல்வத்தை இந்தக் குறள் மறுக்கிறது.", "hi": "यह शिक्षा दूसरे के दुख से आने वाले धन को ठुकराती है।"}
+          },
+          {
+            "label": {"en": "Hide it for the profit", "ta": "லாபத்திற்காக மறை", "hi": "लाभ के लिए छिपाएँ"},
+            "result": {"en": "That choice buys status by causing harm.", "ta": "இந்தத் தேர்வு தீங்கால் மேன்மையை வாங்குகிறது.", "hi": "यह चुनाव हानि से प्रतिष्ठा खरीदता है।"}
+          }
+        ]
+      }
+    },
+    {
+      "id": "tk.0391",
+      "ordinal": 391,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "sequence",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0396"],
+      "headline": {
+        "en": "Learn fully, then live what you learned.",
+        "ta": "முழுதும் கற்று, கற்றபடி நில்.",
+        "hi": "पूरा सीखें, फिर सीखे अनुसार जिएँ।"
+      },
+      "simple_meaning": {
+        "en": "Study a subject until it is free of error, and then let your conduct match that learning.",
+        "ta": "கற்பதைப் பிழையறக் கற்று, பின் அதற்குத் தக நடக்க வேண்டும்.",
+        "hi": "जो सीखना है उसे दोषरहित सीखें, फिर आचरण उसी सीख के योग्य रखें।"
+      },
+      "core_message": {
+        "en": "Learning is incomplete until it shapes action.",
+        "ta": "செயலில் வெளிப்படாத கல்வி முழுமையடையாது.",
+        "hi": "सीख तब तक अधूरी है जब तक वह कर्म न बने।"
+      },
+      "practical_takeaway": {
+        "en": "Let today's conduct match one thing you have studied.",
+        "ta": "இன்று நீங்கள் கற்ற ஒன்றுக்கு ஏற்ப நடங்கள்.",
+        "hi": "आज का आचरण अपनी सीखी एक बात से मिलाएँ।"
+      },
+      "optional_modern_example": {
+        "en": "A nurse who studies dosage carefully and then measures twice is joining learning to conduct.",
+        "ta": "மருந்தளவைக் கவனமாகக் கற்று இருமுறை அளக்கும் செவிலியர் கல்வியை ஒழுக்கத்துடன் இணைக்கிறார்.",
+        "hi": "दवा की मात्रा ध्यान से सीखकर दो बार नापने वाला नर्स अध्ययन को आचरण से जोड़ता है।"
+      },
+      "visual_concept": "Open notebooks followed by careful hands measuring medicine.",
+      "image_generation_prompt": "Realistic two-moment photograph with no text: first an open notebook and careful notes on a desk, then the same person's hands measuring liquid into a marked cup. No readable brand names, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0391.jpg",
+      "visual_panels": [
+        {"label": {"en": "Learn without error", "ta": "பிழையறக் கல்", "hi": "दोषरहित सीखें"}, "image": "/assets/visual/tk-0391.jpg"},
+        {"label": {"en": "Then live accordingly", "ta": "பின் அதற்கேற்ப நில்", "hi": "फिर उसी अनुसार जिएँ"}, "image": "/assets/visual/tk-0391.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0396",
+      "ordinal": 396,
+      "meaning_kind": "natural_phenomenon",
+      "visual_format": "comparison",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0391"],
+      "headline": {
+        "en": "Deeper learning yields more wisdom.",
+        "ta": "ஆழக் கற்க அறிவு ஊறும்.",
+        "hi": "जितना गहरा सीखें, उतना ज्ञान बहे।"
+      },
+      "simple_meaning": {
+        "en": "As a well in sand gives more water the deeper it is dug, a person gains more knowledge the more they learn.",
+        "ta": "மணற்கேணி ஆழத் தோண்டத் தோண்ட நீர் ஊறுவதுபோல், கற்கக் கற்க அறிவு பெருகும்.",
+        "hi": "रेत के कुएँ में जितना गहरा खोदें उतना जल आता है; मनुष्य जितना सीखे उतना ज्ञान बढ़ता है।"
+      },
+      "core_message": {
+        "en": "Understanding grows with continued study.",
+        "ta": "தொடர்ந்து கற்பதால் அறிவு வளரும்.",
+        "hi": "लगातार अध्ययन से समझ बढ़ती है।"
+      },
+      "practical_takeaway": {
+        "en": "Return to a subject instead of stopping at the surface.",
+        "ta": "மேலோட்டத்தில் நிற்காமல் ஒரு பொருளுக்கு மீண்டும் செல்லுங்கள்.",
+        "hi": "सतह पर रुकने के बजाय विषय पर लौटें।"
+      },
+      "optional_modern_example": {
+        "en": "A language learner who revisits the same chapter for a week understands more than one who only skims it once.",
+        "ta": "ஒரு வாரமாக அதே பாடத்தை மீண்டும் படிக்கும் மொழி மாணவர், ஒருமுறை மேலோட்டமாகப் பார்த்தவரைவிட அதிகம் புரிந்துகொள்வார்.",
+        "hi": "एक सप्ताह तक वही अध्याय दोहराने वाला भाषा-विद्यार्थी, एक बार सरसरी देखने वाले से अधिक समझता है।"
+      },
+      "visual_concept": "A deep sand well with water rising, paired with stacked study books.",
+      "image_generation_prompt": "Realistic photograph of a deep well dug in pale sand, clear water visible at the bottom, a rope and bucket beside it. No text, no people faces required, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0396.jpg",
+      "visual_panels": [
+        {"label": {"en": "Deeper well, more water", "ta": "ஆழக் கிணறு, மிகு நீர்", "hi": "गहरा कुआँ, अधिक जल"}, "image": "/assets/visual/tk-0396.jpg"},
+        {"label": {"en": "Deeper study, more knowledge", "ta": "ஆழக் கல்வி, மிகு அறிவு", "hi": "गहरा अध्ययन, अधिक ज्ञान"}, "image": "/assets/visual/tk-0396.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0501",
+      "ordinal": 501,
+      "meaning_kind": "decision",
+      "visual_format": "sequence",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0701"],
+      "headline": {
+        "en": "Test a person by four hard trials.",
+        "ta": "நால்வகைச் சோதனையால் ஒருவரைத் தேர்.",
+        "hi": "चार कठिन परीक्षाओं से व्यक्ति को परखें।"
+      },
+      "simple_meaning": {
+        "en": "A minister should be chosen only after trial in virtue, love of money, love of pleasure, and fear of losing life.",
+        "ta": "அறம், பொருள், இன்பம், உயிரச்சம் ஆகிய நான்கிலும் சோதித்த பின்னரே ஒருவரைத் தேர்ந்தெடுக்க வேண்டும்.",
+        "hi": "मंत्री का चुनाव धर्म, धन, भोग और प्राण-भय—इन चारों की परीक्षा के बाद ही होना चाहिए।"
+      },
+      "core_message": {
+        "en": "Trust follows proven character under pressure.",
+        "ta": "அழுத்தத்தில் நிரூபிக்கப்பட்ட குணமே நம்பிக்கைக்குரியது.",
+        "hi": "दबाव में सिद्ध चरित्र ही विश्वास योग्य है।"
+      },
+      "practical_takeaway": {
+        "en": "Watch how someone acts when tempted or afraid.",
+        "ta": "ஆசை அல்லது அச்சம் வரும்போது ஒருவர் எப்படி நடக்கிறார் என்று பாருங்கள்.",
+        "hi": "देखें कि प्रलोभन या भय में व्यक्ति कैसे चलता है।"
+      },
+      "optional_modern_example": {
+        "en": "Hiring only after seeing how a candidate handles money, praise, and a risky deadline is this four-fold test in a workplace.",
+        "ta": "பணம், பாராட்டு, ஆபத்தான காலக்கெடு ஆகியவற்றை ஒருவர் எப்படிக் கையாள்கிறார் என்று பார்த்த பின் வேலைக்கு எடுப்பது இந்த நால்வகைச் சோதனை.",
+        "hi": "धन, प्रशंसा और जोखिम भरी समय-सीमा पर उम्मीदवार को देखकर ही नौकरी देना कार्यस्थल में यही चार-परीक्षा है।"
+      },
+      "visual_concept": "Four objects on a table: a lamp, coins, a flower garland, and a closed door suggesting danger.",
+      "image_generation_prompt": "Realistic still life of four objects in a row on a dark wooden table: a small oil lamp, a few plain coins, a fresh flower garland, and a heavy closed wooden door key. No text, no faces, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0501.jpg",
+      "visual_panels": [
+        {"label": {"en": "Virtue", "ta": "அறம்", "hi": "धर्म"}, "image": "/assets/visual/tk-0501.jpg"},
+        {"label": {"en": "Money", "ta": "பொருள்", "hi": "धन"}, "image": "/assets/visual/tk-0501.jpg"},
+        {"label": {"en": "Pleasure", "ta": "இன்பம்", "hi": "भोग"}, "image": "/assets/visual/tk-0501.jpg"},
+        {"label": {"en": "Fear for life", "ta": "உயிரச்சம்", "hi": "प्राण-भय"}, "image": "/assets/visual/tk-0501.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0595",
+      "ordinal": 595,
+      "meaning_kind": "natural_phenomenon",
+      "visual_format": "comparison",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0396"],
+      "headline": {
+        "en": "A person's reach follows the mind.",
+        "ta": "உள்ளத்தின் அளவே உயர்வு.",
+        "hi": "मन जितना ऊँचा, व्यक्ति उतना ऊँचा।"
+      },
+      "simple_meaning": {
+        "en": "Lotus stalks rise with the depth of the water; human greatness rises with the measure of the mind.",
+        "ta": "நீர் ஆழத்திற்கு ஏற்ப மலர்த்தண்டு உயர்வதுபோல், உள்ளத்தின் அளவிற்கு ஏற்ப மனித உயர்வு அமையும்.",
+        "hi": "जल की गहराई के साथ कमल-नाल बढ़ती है; मनुष्य की महानता मन के माप से बढ़ती है।"
+      },
+      "core_message": {
+        "en": "Inner capacity sets the height of a life.",
+        "ta": "உள் திறனே வாழ்வின் உயரத்தை நிர்ணயிக்கும்.",
+        "hi": "भीतरी क्षमता ही जीवन की ऊँचाई तय करती है।"
+      },
+      "practical_takeaway": {
+        "en": "Enlarge your thinking before you enlarge your plans.",
+        "ta": "திட்டத்தை விரிவாக்கும் முன் சிந்தனையை விரிவாக்குங்கள்.",
+        "hi": "योजना बढ़ाने से पहले सोच को विस्तृत करें।"
+      },
+      "optional_modern_example": {
+        "en": "A student who only aims to pass stays near the surface; one who wants to understand can carry a harder course.",
+        "ta": "தேர்ச்சி மட்டுமே நோக்கமான மாணவர் மேற்பரப்பில் நிற்பார்; புரிந்துகொள்ள விரும்புபவர் கடினப் பாடத்தையும் தாங்குவார்.",
+        "hi": "केवल पास होने वाला विद्यार्थी सतह पर रहता है; समझने वाला कठिन पाठ्यक्रम भी उठा सकता है।"
+      },
+      "visual_concept": "Lotus flowers whose stems rise with the water level of a pond.",
+      "image_generation_prompt": "Realistic photograph of lotus plants in a pond, long green stems rising through clear water to open pink flowers, morning light. No text, no temple, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0595.jpg",
+      "visual_panels": [
+        {"label": {"en": "Deep water, tall lotus", "ta": "ஆழ நீர், உயர் தாமரை", "hi": "गहरा जल, ऊँचा कमल"}, "image": "/assets/visual/tk-0595.jpg"},
+        {"label": {"en": "Large mind, high life", "ta": "பெரிய உள்ளம், உயர் வாழ்வு", "hi": "बड़ा मन, ऊँचा जीवन"}, "image": "/assets/visual/tk-0595.jpg"}
+      ]
+    },
+    {
+      "id": "tk.0701",
+      "ordinal": 701,
+      "meaning_kind": "relationship",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0501"],
+      "headline": {
+        "en": "The wise read what was never said.",
+        "ta": "சொல்லாததையும் அறிபவரே அறிஞர்.",
+        "hi": "बुद्धिमान वह है जो अनकहा भी पढ़ ले।"
+      },
+      "simple_meaning": {
+        "en": "One who understands another's mind by looking, without being told, is a lasting ornament to the world.",
+        "ta": "சொல்லாமலேயே பார்த்து பிறர் மனக்குறிப்பை அறிபவர், இந்த உலகிற்கு நிலையான அணிகலன் ஆவார்.",
+        "hi": "जो बिना कहे देखकर दूसरे का मन समझ ले, वह संसार का स्थायी आभूषण है।"
+      },
+      "core_message": {
+        "en": "Insight reads intention before speech.",
+        "ta": "பேச்சுக்கு முன்பே நோக்கத்தை அறிவதே நுண்ணறிவு.",
+        "hi": "सूझ वाणी से पहले आशय पढ़ लेती है।"
+      },
+      "practical_takeaway": {
+        "en": "Notice the unspoken need before you answer.",
+        "ta": "பதில் சொல்லும் முன் சொல்லப்படாத தேவையைக் கவனியுங்கள்.",
+        "hi": "उत्तर देने से पहले अनकही आवश्यकता देखें।"
+      },
+      "optional_modern_example": {
+        "en": "A nurse who sees a patient's tightened hand and asks about pain before the patient speaks is reading the unspoken.",
+        "ta": "நோயாளியின் இறுகிய கையைப் பார்த்து, அவர் சொல்லும் முன் வலியைக் கேட்கும் செவிலியர் சொல்லாததை அறிகிறார்.",
+        "hi": "रोगी के कसे हाथ देखकर बोलने से पहले दर्द पूछने वाला नर्स अनकहा पढ़ता है।"
+      },
+      "visual_concept": "Two people in quiet conversation, one watching the other's expression closely.",
+      "image_generation_prompt": "Realistic photograph of two people seated across a simple table, one listening closely while watching the other's thoughtful expression. Soft indoor light, no text, no royal court costume drama, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0701.jpg"
+    },
+    {
+      "id": "tk.0801",
+      "ordinal": 801,
+      "meaning_kind": "relationship",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0072"],
+      "headline": {
+        "en": "True friendship survives familiarity.",
+        "ta": "உண்மை நட்பு பழக்கத்தாலும் சிதையாது.",
+        "hi": "सच्ची मित्रता परिचय से नहीं टूटती।"
+      },
+      "simple_meaning": {
+        "en": "Close friendship is a bond that familiar, everyday acts cannot damage or wear away.",
+        "ta": "நெருக்கமான பழக்கத்தால் செய்யும் அன்றாடச் செயல்களாலும் சிதையாத உறவே உண்மையான நட்பு.",
+        "hi": "घनिष्ठ मित्रता वह बंधन है जिसे लंबे परिचय के सहज कार्य भी तोड़ नहीं सकते।"
+      },
+      "core_message": {
+        "en": "Intimacy is not a license to harm.",
+        "ta": "நெருக்கம் புண்படுத்தும் உரிமை அல்ல.",
+        "hi": "निकटता चोट पहुँचाने का अधिकार नहीं है।"
+      },
+      "practical_takeaway": {
+        "en": "Keep courtesy even with people who know you well.",
+        "ta": "உங்களை நன்கு அறிந்தவரிடமும் மரியாதையைக் காக்கவும்.",
+        "hi": "जो आपको अच्छी तरह जानते हैं, उनके साथ भी शिष्टाचार रखें।"
+      },
+      "optional_modern_example": {
+        "en": "A longtime friend who still asks before borrowing a tool is protecting the friendship, not standing on ceremony.",
+        "ta": "பல ஆண்டு நண்பராக இருந்தும் கருவியை எடுப்பதற்கு முன் கேட்பவர், சடங்கல்ல, நட்பைக் காக்கிறார்.",
+        "hi": "पुराना मित्र औज़ार लेने से पहले पूछे, तो वह दिखावा नहीं, मित्रता बचा रहा है।"
+      },
+      "visual_concept": "Two old friends sharing tea, one asking before taking a shared tool.",
+      "image_generation_prompt": "Realistic photograph of two older friends sitting on a veranda with tea, one politely offering a well-used hand tool rather than grabbing it. Warm daylight, no text, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-0801.jpg"
+    },
+    {
+      "id": "tk.1001",
+      "ordinal": 1001,
+      "meaning_kind": "ethical_principle",
+      "visual_format": "single",
+      "editorial_review_status": "approved_pilot",
+      "requires_human_review": false,
+      "related_passages": ["tk.0221"],
+      "headline": {
+        "en": "Unused wealth leaves a life unfinished.",
+        "ta": "பயன்படாச் செல்வம் வாழ்வை முடிக்காது.",
+        "hi": "बिना उपयोग का धन जीवन अधूरा छोड़ता है।"
+      },
+      "simple_meaning": {
+        "en": "Someone who stores great riches and never uses them has achieved nothing with that heap.",
+        "ta": "பெருஞ்செல்வத்தைச் சேர்த்து வைத்து அதை அனுபவியாதவர், அந்தக் குவியலால் எதையும் சாதித்ததில்லை.",
+        "hi": "जो बड़ा धन जोड़कर उसे भोगता नहीं, उस ढेर से कुछ भी सिद्ध नहीं करता।"
+      },
+      "core_message": {
+        "en": "Wealth unused serves no living purpose.",
+        "ta": "பயன்படுத்தாத செல்வம் உயிருள்ள நோக்கத்திற்கு உதவாது.",
+        "hi": "अनुपयोगी धन किसी जीवित प्रयोजन की सेवा नहीं करता।"
+      },
+      "practical_takeaway": {
+        "en": "Put stored resources to a real use.",
+        "ta": "சேர்த்து வைத்ததை உண்மையான பயனுக்குக் கொண்டு வாருங்கள்.",
+        "hi": "जमा साधनों को वास्तविक उपयोग में लाएँ।"
+      },
+      "optional_modern_example": {
+        "en": "Grain locked in a store while the household eats poorly is wealth that has stopped serving life.",
+        "ta": "வீட்டார் குறைவாக உண்ணும்போது களஞ்சியத்தில் பூட்டிய தானியம், வாழ்வுக்கு உதவாத செல்வம்.",
+        "hi": "घर वाले कम खाएँ और अनाज गोदाम में बंद रहे, तो वह धन जीवन की सेवा छोड़ चुका है।"
+      },
+      "visual_concept": "Locked grain sacks in a storehouse beside an almost empty kitchen pot.",
+      "image_generation_prompt": "Realistic photograph of tied grain sacks locked behind a wooden storehouse door, and nearby a small kitchen with an almost empty cooking pot. No text, no gold treasure cliché, no manuscript.",
+      "visual_asset_url": "/assets/visual/tk-1001.jpg"
+    }
+  ]
+}

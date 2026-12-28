@@ -208,8 +208,8 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
         final card = cards[index];
         return WisdomCardView(
           card: card,
-          onListen: () => tts.speak('${card['original_text']} ${card['translation']?['text'] ?? ''}'),
-          onShare: () => SharePlus.instance.share(ShareParams(text: '${card['original_text']}\n\n${card['translation']?['text'] ?? ''}')),
+          onListen: () => tts.speak('${card['headline'] ?? ''} ${card['simple_meaning']?['body'] ?? card['original_text']}'),
+          onShare: () => SharePlus.instance.share(ShareParams(text: '${card['headline'] ?? card['stable_ref']}\n\n${card['simple_meaning']?['body'] ?? card['original_text']}')),
           onStudy: () => context.push('/study/${card['id']}'),
           onBookmark: () async {
             final store = ref.read(storeProvider);
@@ -227,7 +227,7 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
   }
 }
 
-class WisdomCardView extends StatelessWidget {
+class WisdomCardView extends StatefulWidget {
   const WisdomCardView({
     super.key,
     required this.card,
@@ -244,39 +244,81 @@ class WisdomCardView extends StatelessWidget {
   final VoidCallback onBookmark;
 
   @override
+  State<WisdomCardView> createState() => _WisdomCardViewState();
+}
+
+class _WisdomCardViewState extends State<WisdomCardView> {
+  bool showOriginal = false;
+
+  @override
   Widget build(BuildContext context) {
-    final translation = card['translation'] as Map?;
-    return Stack(
-      fit: StackFit.expand,
-      children: [
-        Image.network(assetUrl(card['background_image'] as String?), fit: BoxFit.cover),
-        Container(color: const Color(0xB8102820)),
-        SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(20, 24, 20, 24),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('${card['work']['title']} · ${card['stable_ref']}', style: const TextStyle(color: WwColors.gold)),
-                const Spacer(),
-                Text(card['original_text'] as String, style: const TextStyle(color: WwColors.ivory, fontFamily: 'NotoSerifTamil', fontSize: 28, height: 1.35)),
-                const SizedBox(height: 12),
-                Text(translation?['text'] as String? ?? '', style: const TextStyle(color: WwColors.ivory, fontFamily: 'NotoSerif', fontSize: 18, height: 1.4)),
-                const SizedBox(height: 16),
-                Wrap(
-                  spacing: 8,
-                  children: [
-                    FilledButton(onPressed: onBookmark, child: const Text('Bookmark')),
-                    OutlinedButton(onPressed: onStudy, child: const Text('Deep study')),
-                    OutlinedButton(onPressed: onListen, child: const Text('Listen')),
-                    OutlinedButton(onPressed: onShare, child: const Text('Share')),
-                  ],
+    final card = widget.card;
+    final reviewed = card['visual_status'] == 'approved_pilot';
+    final meaning = (card['simple_meaning'] as Map?)?['body'] as String?;
+    return ColoredBox(
+      color: WwColors.ivory,
+      child: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                flex: showOriginal ? 8 : 11,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(24),
+                  child: Image.network(
+                    assetUrl((card['visual_asset_url'] ?? card['background_image']) as String?),
+                    fit: BoxFit.cover,
+                    width: double.infinity,
+                  ),
                 ),
+              ),
+              const SizedBox(height: 14),
+              Text('${card['work']['title']} · ${card['stable_ref']}', style: const TextStyle(color: WwColors.gold)),
+              const SizedBox(height: 8),
+              Text(
+                reviewed ? (card['headline'] as String? ?? '') : (card['original_text'] as String),
+                style: TextStyle(
+                  color: WwColors.forest,
+                  fontFamily: reviewed ? 'NotoSerif' : 'NotoSerifTamil',
+                  fontSize: 28,
+                  height: 1.2,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                reviewed ? (meaning ?? '') : 'A reviewed modern explanation for this teaching is still in editorial review.',
+                style: const TextStyle(color: Color(0xFF1C2420), fontSize: 16, height: 1.4),
+              ),
+              if (reviewed && !showOriginal && card['practical_takeaway'] != null) ...[
+                const SizedBox(height: 8),
+                Text(card['practical_takeaway'] as String, style: const TextStyle(color: WwColors.forest, fontSize: 16)),
               ],
-            ),
+              if (reviewed && showOriginal) ...[
+                const SizedBox(height: 8),
+                Text(card['original_text'] as String, style: const TextStyle(fontFamily: 'NotoSerifTamil', fontSize: 18, height: 1.35)),
+              ],
+              const SizedBox(height: 12),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  if (reviewed)
+                    OutlinedButton(
+                      onPressed: () => setState(() => showOriginal = !showOriginal),
+                      child: const Text('Read original'),
+                    ),
+                  FilledButton(onPressed: widget.onBookmark, child: const Text('Bookmark')),
+                  OutlinedButton(onPressed: widget.onStudy, child: const Text('Deep study')),
+                  OutlinedButton(onPressed: widget.onListen, child: const Text('Listen')),
+                  OutlinedButton(onPressed: widget.onShare, child: const Text('Share')),
+                ],
+              ),
+            ],
           ),
         ),
-      ],
+      ),
     );
   }
 }

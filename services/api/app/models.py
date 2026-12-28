@@ -198,6 +198,7 @@ class ContentCard(Base, TimestampMixin):
     id: Mapped[str] = mapped_column(String(80), primary_key=True)
     passage_id: Mapped[str] = mapped_column(ForeignKey("passages.id"), unique=True)
     background_image: Mapped[str | None] = mapped_column(String(300))
+    visual_payload: Mapped[dict | None] = mapped_column(JSONB)
     publication_status: Mapped[str] = mapped_column(String(40), default="draft")
     feed_rank: Mapped[int] = mapped_column(Integer, default=0)
 

@@ -22,6 +22,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     const prefs = readPrefs();
     setLang(prefs.language);
     writePrefs(prefs);
+    document.documentElement.dataset.theme = prefs.theme;
+    const syncTheme = () => {
+      document.documentElement.dataset.theme = readPrefs().theme;
+    };
+    window.addEventListener("storage", syncTheme);
+    window.addEventListener("ww-prefs", syncTheme);
+    return () => {
+      window.removeEventListener("storage", syncTheme);
+      window.removeEventListener("ww-prefs", syncTheme);
+    };
   }, []);
 
   return (

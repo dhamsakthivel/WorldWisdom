@@ -16,7 +16,7 @@ function SearchInner() {
 
   async function run(query: string) {
     if (!query.trim()) return;
-    const data = await api.search(query.trim());
+    const data = await api.search(query.trim(), readPrefs().language);
     setItems(data.items);
   }
 
@@ -48,6 +48,7 @@ function SearchInner() {
           {items.map((card) => (
             <Link key={card.id} href={`/study/${card.id}`} className="block rounded-2xl border border-[var(--ww-line)] p-4">
               <p className="text-xs text-[var(--ww-gold)]">{card.stable_ref}</p>
+              {card.headline && <p className="editorial mt-2 text-xl">{card.headline}</p>}
               <p className="tamil mt-2">{card.original_text}</p>
             </Link>
           ))}

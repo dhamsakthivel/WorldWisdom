@@ -57,7 +57,7 @@ class WisdomApi {
 }
 
 String assetUrl(String? path) {
-  if (path == null || path.isEmpty) return '$apiBase/assets/images/bg-palm-leaf.jpg';
+  if (path == null || path.isEmpty) return '$apiBase/assets/images/bg-monsoon-fields.jpg';
   if (path.startsWith('http')) return path;
   return '$apiBase$path';
 }

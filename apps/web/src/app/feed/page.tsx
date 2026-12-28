@@ -69,7 +69,7 @@ export default function FeedPage() {
 
   return (
     <AppShell>
-      <div className="sticky top-0 z-10 flex gap-2 bg-[var(--ww-surface)] px-4 py-3 md:px-8">
+      <div className="sticky top-0 z-10 flex justify-center gap-2 bg-[var(--ww-bg)] px-4 py-3 md:px-8">
         {(["personalized", "sequential", "discovery"] as const).map((item) => (
           <button
             key={item}
@@ -94,7 +94,7 @@ export default function FeedPage() {
         </div>
       )}
       <div
-        className="h-[calc(100dvh-7.5rem)] snap-y snap-mandatory overflow-y-auto md:h-[calc(100dvh-3.5rem)]"
+        className="h-[calc(100dvh-13.75rem)] snap-y snap-mandatory overflow-y-auto md:h-[calc(100dvh-3.5rem)]"
         onScroll={(event) => {
           const el = event.currentTarget;
           const index = Math.round(el.scrollTop / el.clientHeight);

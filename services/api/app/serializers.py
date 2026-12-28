@@ -4,6 +4,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models import Chapter, ContentCard, Interpretation, Passage, Translation, Work
+from app.visual import apply_visual
 
 
 def translation_map(db: Session, passage_id: str) -> dict[str, dict]:
@@ -50,7 +51,7 @@ def serialize_card(db: Session, passage: Passage, lang: str = "en") -> dict:
     preferred = translations.get("edition.thirukkural.en.pope1886") or next(iter(translations.values()), None)
     meaning = interpretations.get("simple_meaning")
     action = interpretations.get("action")
-    return {
+    payload = {
         "id": passage.id,
         "stable_ref": passage.stable_ref,
         "ordinal": passage.ordinal,
@@ -85,3 +86,4 @@ def serialize_card(db: Session, passage: Passage, lang: str = "en") -> dict:
             "practical_application": "editorial",
         },
     }
+    return apply_visual(payload, lang)
