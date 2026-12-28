@@ -1,0 +1,1105 @@
+{
+  "works": [
+    {
+      "id": "work.thirukkural",
+      "slug": "thirukkural",
+      "title": "Thirukkural",
+      "author": "Tiruvalluvar",
+      "original_language": "Tamil",
+      "publication_status": "phase1_published",
+      "passages_included": true,
+      "rights_note": "Phase 1 published from a CC0/public-domain edition."
+    },
+    {
+      "id": "work.bhagavad-gita",
+      "slug": "bhagavad-gita",
+      "title": "Bhagavad Gita",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.dhammapada",
+      "slug": "dhammapada",
+      "title": "Dhammapada",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.meditations",
+      "slug": "meditations",
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tao-te-ching",
+      "slug": "tao-te-ching",
+      "title": "Tao Te Ching",
+      "author": "Laozi",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.akananuru",
+      "slug": "akananuru",
+      "title": "Akananuru",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.purananuru",
+      "slug": "purananuru",
+      "title": "Purananuru",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.narrinai",
+      "slug": "narrinai",
+      "title": "Narrinai",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.kuruntokai",
+      "slug": "kuruntokai",
+      "title": "Kuruntokai",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.ainkurunuru",
+      "slug": "ainkurunuru",
+      "title": "Ainkurunuru",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.patirruppattu",
+      "slug": "patirruppattu",
+      "title": "Patirruppattu",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.paripatal",
+      "slug": "paripatal",
+      "title": "Paripatal",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.kalittokai",
+      "slug": "kalittokai",
+      "title": "Kalittokai",
+      "author": "Sangam poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tirumurukarruppatai",
+      "slug": "tirumurukarruppatai",
+      "title": "Tirumurukarruppatai",
+      "author": "Nakkirar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.porunararruppatai",
+      "slug": "porunararruppatai",
+      "title": "Porunararruppatai",
+      "author": "Mutattamakanniyar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.cirupanarruppatai",
+      "slug": "cirupanarruppatai",
+      "title": "Cirupanarruppatai",
+      "author": "Nattattanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.perumpanarruppatai",
+      "slug": "perumpanarruppatai",
+      "title": "Perumpanarruppatai",
+      "author": "Uruttirankannanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mullaippattu",
+      "slug": "mullaippattu",
+      "title": "Mullaippattu",
+      "author": "Napputanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.maturaikkanci",
+      "slug": "maturaikkanci",
+      "title": "Maturaikkanci",
+      "author": "Mankuti Marutanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.nedunalvadai",
+      "slug": "nedunalvadai",
+      "title": "Nedunalvadai",
+      "author": "Nakkirar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.kurincippattu",
+      "slug": "kurincippattu",
+      "title": "Kurincippattu",
+      "author": "Kapilar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.pattinappalai",
+      "slug": "pattinappalai",
+      "title": "Pattinappalai",
+      "author": "Uruttirankannanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.malaipatukatam",
+      "slug": "malaipatukatam",
+      "title": "Malaipatukatam",
+      "author": "Perunkaucikanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.silappatikaram",
+      "slug": "silappatikaram",
+      "title": "Silappatikaram",
+      "author": "Ilanko Atikal",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.manimekalai",
+      "slug": "manimekalai",
+      "title": "Manimekalai",
+      "author": "Cattanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.nalatiyar",
+      "slug": "nalatiyar",
+      "title": "Nalatiyar",
+      "author": "Jain poets",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.pazhamozhi-nanuru",
+      "slug": "pazhamozhi-nanuru",
+      "title": "Pazhamozhi Nanuru",
+      "author": "Munrurai Araiyanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.inna-narpatu",
+      "slug": "inna-narpatu",
+      "title": "Inna Narpatu",
+      "author": "Kapilar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.iniyavai-narpatu",
+      "slug": "iniyavai-narpatu",
+      "title": "Iniyavai Narpatu",
+      "author": "Putancentanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tirikatukam",
+      "slug": "tirikatukam",
+      "title": "Tirikatukam",
+      "author": "Nallatanar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.acar-kovai",
+      "slug": "acar-kovai",
+      "title": "Acarakkovai",
+      "author": "Peruvayin Mulliyar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mutumozhikkanci",
+      "slug": "mutumozhikkanci",
+      "title": "Mutumozhikkanci",
+      "author": "Maturai Kutalur Kilar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.elati",
+      "slug": "elati",
+      "title": "Elati",
+      "author": "Kanimetaviyar",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tirikatukam-related",
+      "slug": "tirikatukam-related",
+      "title": "Cirupancamulam",
+      "author": "Kariyasan",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.inna-related",
+      "slug": "inna-related",
+      "title": "Titamoli",
+      "author": "Unknown",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.isha-upanishad",
+      "slug": "isha-upanishad",
+      "title": "Isha Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.kena-upanishad",
+      "slug": "kena-upanishad",
+      "title": "Kena Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.katha-upanishad",
+      "slug": "katha-upanishad",
+      "title": "Katha Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.prashna-upanishad",
+      "slug": "prashna-upanishad",
+      "title": "Prashna Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mundaka-upanishad",
+      "slug": "mundaka-upanishad",
+      "title": "Mundaka Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mandukya-upanishad",
+      "slug": "mandukya-upanishad",
+      "title": "Mandukya Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.taittiriya-upanishad",
+      "slug": "taittiriya-upanishad",
+      "title": "Taittiriya Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.aitareya-upanishad",
+      "slug": "aitareya-upanishad",
+      "title": "Aitareya Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.chandogya-upanishad",
+      "slug": "chandogya-upanishad",
+      "title": "Chandogya Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.brihadaranyaka-upanishad",
+      "slug": "brihadaranyaka-upanishad",
+      "title": "Brihadaranyaka Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.svetasvatara-upanishad",
+      "slug": "svetasvatara-upanishad",
+      "title": "Svetasvatara Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.maitri-upanishad",
+      "slug": "maitri-upanishad",
+      "title": "Maitri Upanishad",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.ramayana",
+      "slug": "ramayana",
+      "title": "Ramayana",
+      "author": "Valmiki",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mahabharata",
+      "slug": "mahabharata",
+      "title": "Mahabharata",
+      "author": "Vyasa",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.panchatantra",
+      "slug": "panchatantra",
+      "title": "Panchatantra",
+      "author": "Vishnu Sharma",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.hitopadesha",
+      "slug": "hitopadesha",
+      "title": "Hitopadesha",
+      "author": "Narayana",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.yoga-sutras",
+      "slug": "yoga-sutras",
+      "title": "Yoga Sutras",
+      "author": "Patanjali",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.arthashastra",
+      "slug": "arthashastra",
+      "title": "Arthashastra",
+      "author": "Kautilya",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.manusmriti",
+      "slug": "manusmriti",
+      "title": "Manusmriti",
+      "author": "Traditional",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.sutta-nipata",
+      "slug": "sutta-nipata",
+      "title": "Sutta Nipata",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.udana",
+      "slug": "udana",
+      "title": "Udana",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.itivuttaka",
+      "slug": "itivuttaka",
+      "title": "Itivuttaka",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.theragatha",
+      "slug": "theragatha",
+      "title": "Theragatha",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.therigatha",
+      "slug": "therigatha",
+      "title": "Therigatha",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.milinda-panha",
+      "slug": "milinda-panha",
+      "title": "Milinda Panha",
+      "author": "Traditional",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.visuddhimagga",
+      "slug": "visuddhimagga",
+      "title": "Visuddhimagga",
+      "author": "Buddhaghosa",
+      "original_language": "Pali",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.bodhicaryavatara",
+      "slug": "bodhicaryavatara",
+      "title": "Bodhicaryavatara",
+      "author": "Shantideva",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tattvartha-sutra",
+      "slug": "tattvartha-sutra",
+      "title": "Tattvartha Sutra",
+      "author": "Umaswati",
+      "original_language": "Sanskrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.samayasara",
+      "slug": "samayasara",
+      "title": "Samayasara",
+      "author": "Kundakunda",
+      "original_language": "Prakrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.uttaradhyayana",
+      "slug": "uttaradhyayana",
+      "title": "Uttaradhyayana Sutra",
+      "author": "Traditional",
+      "original_language": "Prakrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.acaranga",
+      "slug": "acaranga",
+      "title": "Acaranga Sutra",
+      "author": "Traditional",
+      "original_language": "Prakrit",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.analects",
+      "slug": "analects",
+      "title": "Analects",
+      "author": "Confucius",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.mencius",
+      "slug": "mencius",
+      "title": "Mencius",
+      "author": "Mengzi",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.great-learning",
+      "slug": "great-learning",
+      "title": "Great Learning",
+      "author": "Traditional",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.doctrine-of-the-mean",
+      "slug": "doctrine-of-the-mean",
+      "title": "Doctrine of the Mean",
+      "author": "Traditional",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.zhuangzi",
+      "slug": "zhuangzi",
+      "title": "Zhuangzi",
+      "author": "Zhuang Zhou",
+      "original_language": "Chinese",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.iliad",
+      "slug": "iliad",
+      "title": "Iliad",
+      "author": "Homer",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.odyssey",
+      "slug": "odyssey",
+      "title": "Odyssey",
+      "author": "Homer",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.apology",
+      "slug": "apology",
+      "title": "Apology",
+      "author": "Plato",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.republic",
+      "slug": "republic",
+      "title": "Republic",
+      "author": "Plato",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.phaedo",
+      "slug": "phaedo",
+      "title": "Phaedo",
+      "author": "Plato",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.nicomachean-ethics",
+      "slug": "nicomachean-ethics",
+      "title": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.politics",
+      "slug": "politics",
+      "title": "Politics",
+      "author": "Aristotle",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.enchiridion",
+      "slug": "enchiridion",
+      "title": "Enchiridion",
+      "author": "Epictetus",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.discourses",
+      "slug": "discourses",
+      "title": "Discourses",
+      "author": "Epictetus",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.letters-seneca",
+      "slug": "letters-seneca",
+      "title": "Moral Letters",
+      "author": "Seneca",
+      "original_language": "Latin",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.on-duties",
+      "slug": "on-duties",
+      "title": "On Duties",
+      "author": "Cicero",
+      "original_language": "Latin",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.on-friendship",
+      "slug": "on-friendship",
+      "title": "On Friendship",
+      "author": "Cicero",
+      "original_language": "Latin",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.lucretius",
+      "slug": "lucretius",
+      "title": "On the Nature of Things",
+      "author": "Lucretius",
+      "original_language": "Latin",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.aeneid",
+      "slug": "aeneid",
+      "title": "Aeneid",
+      "author": "Virgil",
+      "original_language": "Latin",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.proverbs",
+      "slug": "proverbs",
+      "title": "Proverbs",
+      "author": "Traditional",
+      "original_language": "Hebrew",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.ecclesiastes",
+      "slug": "ecclesiastes",
+      "title": "Ecclesiastes",
+      "author": "Traditional",
+      "original_language": "Hebrew",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.job",
+      "slug": "job",
+      "title": "Job",
+      "author": "Traditional",
+      "original_language": "Hebrew",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.psalms-wisdom",
+      "slug": "psalms-wisdom",
+      "title": "Wisdom Psalms selection",
+      "author": "Traditional",
+      "original_language": "Hebrew",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.sermon-on-the-mount",
+      "slug": "sermon-on-the-mount",
+      "title": "Sermon on the Mount",
+      "author": "Traditional",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.james",
+      "slug": "james",
+      "title": "Letter of James",
+      "author": "Traditional",
+      "original_language": "Greek",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.quran-wisdom-selection",
+      "slug": "quran-wisdom-selection",
+      "title": "Quran wisdom selection",
+      "author": "Traditional",
+      "original_language": "Arabic",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.nahj-al-balagha",
+      "slug": "nahj-al-balagha",
+      "title": "Nahj al-Balagha",
+      "author": "Traditional",
+      "original_language": "Arabic",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.masnavi-selection",
+      "slug": "masnavi-selection",
+      "title": "Masnavi selection",
+      "author": "Rumi",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.gulistan",
+      "slug": "gulistan",
+      "title": "Gulistan",
+      "author": "Saadi",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.bustan",
+      "slug": "bustan",
+      "title": "Bustan",
+      "author": "Saadi",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.shahnameh-wisdom",
+      "slug": "shahnameh-wisdom",
+      "title": "Shahnameh wisdom selection",
+      "author": "Ferdowsi",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.conference-of-birds",
+      "slug": "conference-of-birds",
+      "title": "The Conference of the Birds",
+      "author": "Attar",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.rubaiyat-selection",
+      "slug": "rubaiyat-selection",
+      "title": "Ruba'iyat selection",
+      "author": "Khayyam",
+      "original_language": "Persian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.instruction-of-ptahhotep",
+      "slug": "instruction-of-ptahhotep",
+      "title": "Instruction of Ptahhotep",
+      "author": "Ptahhotep",
+      "original_language": "Egyptian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.instruction-of-amenemope",
+      "slug": "instruction-of-amenemope",
+      "title": "Instruction of Amenemope",
+      "author": "Amenemope",
+      "original_language": "Egyptian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.book-of-the-dead-ethics",
+      "slug": "book-of-the-dead-ethics",
+      "title": "Egyptian ethical selections",
+      "author": "Traditional",
+      "original_language": "Egyptian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.epic-of-gilgamesh",
+      "slug": "epic-of-gilgamesh",
+      "title": "Epic of Gilgamesh",
+      "author": "Traditional",
+      "original_language": "Akkadian",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.avvesta-gathas",
+      "slug": "avvesta-gathas",
+      "title": "Gathas",
+      "author": "Traditional",
+      "original_language": "Avestan",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.guru-granth-wisdom",
+      "slug": "guru-granth-wisdom",
+      "title": "Guru Granth Sahib wisdom selection",
+      "author": "Traditional",
+      "original_language": "Punjabi",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.basavanna-vachanas",
+      "slug": "basavanna-vachanas",
+      "title": "Vachanas",
+      "author": "Basavanna",
+      "original_language": "Kannada",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tukaram-abhangs",
+      "slug": "tukaram-abhangs",
+      "title": "Abhangs",
+      "author": "Tukaram",
+      "original_language": "Marathi",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.kabir-doha",
+      "slug": "kabir-doha",
+      "title": "Doha",
+      "author": "Kabir",
+      "original_language": "Hindi",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tiruppavai",
+      "slug": "tiruppavai",
+      "title": "Tiruppavai",
+      "author": "Andal",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    },
+    {
+      "id": "work.tevaram-selection",
+      "slug": "tevaram-selection",
+      "title": "Tevaram selection",
+      "author": "Nayanars",
+      "original_language": "Tamil",
+      "publication_status": "catalogued",
+      "passages_included": false,
+      "rights_note": "Bibliographic catalog entry only. No passages imported until an authorized edition is registered."
+    }
+  ],
+  "count": 110
+}

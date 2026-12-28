@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@source "../**/*.{ts,tsx}";
+@import "./tokens.css";
+
+@font-face {
+  font-family: "Noto Serif";
+  src: url("/assets/fonts/NotoSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif";
+  src: url("/assets/fonts/NotoSerif-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("/assets/fonts/NotoSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif Tamil";
+  src: url("/assets/fonts/NotoSerifTamil-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif Tamil";
+  src: url("/assets/fonts/NotoSerifTamil-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  src: url("/assets/fonts/NotoSerifDevanagari-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  src: url("/assets/fonts/NotoSerifDevanagari-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: hidden;
+  background: var(--ww-bg);
+  color: var(--ww-fg);
+  font-family: var(--font-ui);
+}
+
+h1,
+h2,
+.editorial {
+  font-family: var(--font-editorial);
+}
+
+.tamil {
+  font-family: "Noto Serif Tamil", var(--font-editorial);
+}
+
+.hindi {
+  font-family: "Noto Serif Devanagari", var(--font-editorial);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ww-gold);
+  outline-offset: 3px;
+}

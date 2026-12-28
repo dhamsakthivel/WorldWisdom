@@ -1,0 +1,14 @@
+---
+description: World Wisdom engineering rules
+alwaysApply: true
+---
+
+# World Wisdom
+
+- Never fabricate passages, quotations, translations, or citations.
+- Never publish unapproved content to the public feed.
+- Never commit secrets. Use `.env.example` placeholders only.
+- Keep original quotations, translations, scholarly commentary, and editorial reflections labeled separately.
+- Guest access comes before account creation.
+- Do not infer religion or other sensitive traits without user input.
+- Prefer measured results over claimed performance targets.

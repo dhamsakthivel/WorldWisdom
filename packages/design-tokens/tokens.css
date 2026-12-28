@@ -1,0 +1,38 @@
+:root {
+  --ww-forest: #183b30;
+  --ww-gold: #d4af64;
+  --ww-ivory: #f6f3ea;
+  --ww-midnight: #172127;
+  --ww-sage: #779b83;
+  --ww-ivory-muted: #e7e1d2;
+  --ww-forest-deep: #102820;
+  --ww-ink: #1c2420;
+  --ww-danger: #8c3a32;
+  --ww-bg: var(--ww-ivory);
+  --ww-fg: var(--ww-ink);
+  --ww-muted: #4d5a54;
+  --ww-surface: rgba(246, 243, 234, 0.92);
+  --ww-line: rgba(24, 59, 48, 0.14);
+  --ww-focus: #d4af64;
+  --font-editorial: "Noto Serif", "Noto Serif Tamil", "Noto Serif Devanagari", serif;
+  --font-ui: "Noto Sans", "Noto Sans Tamil", "Noto Sans Devanagari", sans-serif;
+}
+
+[data-theme="dark"] {
+  --ww-bg: var(--ww-midnight);
+  --ww-fg: var(--ww-ivory);
+  --ww-muted: #c5c0b2;
+  --ww-surface: rgba(23, 33, 39, 0.9);
+  --ww-line: rgba(246, 243, 234, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

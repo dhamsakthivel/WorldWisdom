@@ -1,0 +1,75 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: worldwisdom
+          POSTGRES_PASSWORD: worldwisdom_dev
+          POSTGRES_DB: worldwisdom
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U worldwisdom"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+      redis:
+        image: redis:7.4-alpine
+        ports:
+          - 6379:6379
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r services/api/requirements.txt
+      - run: PYTHONPATH=services/api:services/content-ingestion python services/api/scripts/bootstrap.py
+        env:
+          DATABASE_URL: postgresql+psycopg://worldwisdom:worldwisdom_dev@localhost:5432/worldwisdom
+          REDIS_URL: redis://localhost:6379/0
+          JWT_SECRET: ci-secret
+          ADMIN_BOOTSTRAP_TOKEN: ci-admin
+      - run: PYTHONPATH=services/api:services/content-ingestion pytest -q services/api/tests
+        env:
+          DATABASE_URL: postgresql+psycopg://worldwisdom:worldwisdom_dev@localhost:5432/worldwisdom
+          REDIS_URL: redis://localhost:6379/0
+          JWT_SECRET: ci-secret
+          ADMIN_BOOTSTRAP_TOKEN: ci-admin
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+        working-directory: apps/web
+      - run: npm run build
+        working-directory: apps/web
+      - run: npm ci
+        working-directory: apps/admin
+      - run: npm run build
+        working-directory: apps/admin
+
+  mobile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+        working-directory: apps/mobile
+      - run: flutter analyze
+        working-directory: apps/mobile
+      - run: flutter test
+        working-directory: apps/mobile

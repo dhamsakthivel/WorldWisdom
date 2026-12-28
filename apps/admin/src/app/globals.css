@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --forest: #183b30;
+  --gold: #d4af64;
+  --ivory: #f6f3ea;
+  --midnight: #172127;
+}
+
+body {
+  background: var(--ivory);
+  color: #1c2420;
+  font-family: Georgia, "Noto Serif", serif;
+}

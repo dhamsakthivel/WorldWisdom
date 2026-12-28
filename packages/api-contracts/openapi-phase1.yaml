@@ -1,0 +1,97 @@
+openapi: 3.1.0
+info:
+  title: World Wisdom API
+  version: 0.1.0
+  description: Phase 1 shared backend for feed, study, library, bookmarks, and sharing.
+servers:
+  - url: http://localhost:8000
+paths:
+  /health:
+    get:
+      summary: Liveness and dependency health
+      responses:
+        "200":
+          description: Service health
+  /v1/guest/session:
+    post:
+      summary: Create a guest session without account creation
+      responses:
+        "200":
+          description: Guest token
+  /v1/feed:
+    get:
+      summary: Cursor-paginated wisdom feed
+      parameters:
+        - in: query
+          name: mode
+          schema:
+            type: string
+            enum: [personalized, sequential, discovery]
+        - in: query
+          name: cursor
+          schema:
+            type: string
+        - in: query
+          name: lang
+          schema:
+            type: string
+        - in: query
+          name: limit
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Feed page
+  /v1/passages/{passage_id}:
+    get:
+      summary: Passage card
+      parameters:
+        - in: path
+          name: passage_id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Passage
+  /v1/passages/{passage_id}/study:
+    get:
+      summary: Deep study payload with source-kind labels
+      parameters:
+        - in: path
+          name: passage_id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Study
+  /v1/works:
+    get:
+      summary: Library works
+      responses:
+        "200":
+          description: Works
+  /v1/search:
+    get:
+      summary: Passage search
+      parameters:
+        - in: query
+          name: q
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Results
+  /v1/bookmarks:
+    get:
+      summary: List bookmarks
+      responses:
+        "200":
+          description: Bookmarks
+    post:
+      summary: Add bookmark
+      responses:
+        "200":
+          description: Bookmark

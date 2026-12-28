@@ -1,0 +1,31 @@
+{
+  "work_id": "work.thirukkural",
+  "edition_id": "edition.thirukkural.ta.canonical-cc0",
+  "title": "Thirukkural",
+  "title_ta": "திருக்குறள்",
+  "author": "Tiruvalluvar",
+  "original_language": "ta",
+  "source_dataset": "ashwingopalsamy/thirukkural-tamil-dataset",
+  "source_url": "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset",
+  "retrieved_files": [
+    "kurals.jsonl",
+    "adhikarams.jsonl",
+    "divisions.jsonl",
+    "pope1886-en.jsonl",
+    "drew-lazarus-en.jsonl"
+  ],
+  "license": "CC0-1.0",
+  "public_domain_determination": "The Tamil original is an ancient public-domain classic. The dataset publisher released the core text and listed English translations under CC0-1.0. Pope 1886 and Drew/Lazarus 19th-century translations are public domain by age.",
+  "redistribution_rights": "permitted",
+  "attribution_requirements": "Retain source dataset citation, translator names, and CC0 notice.",
+  "adaptation_permissions": "permitted",
+  "ai_processing_permissions": "permitted for original educational explanations that do not replace source quotations",
+  "geographic_restrictions": "none recorded",
+  "content_verification_status": "verified_digital_cc0",
+  "notes": [
+    "The World Wisdom master catalog was not present in this repository at project start.",
+    "Project Madurai etexts were not redistributed because their terms ask coordinators to be contacted before online distribution.",
+    "Modern Tamil commentaries by Mu. Varadarajan, Solomon Pappaiah, and M. Karunanidhi are excluded as copyrighted.",
+    "Hindi verse translations are not included until a complete, rights-cleared machine-readable edition is ingested."
+  ]
+}

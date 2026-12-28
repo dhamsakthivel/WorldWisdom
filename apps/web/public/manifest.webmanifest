@@ -1,0 +1,16 @@
+{
+  "name": "World Wisdom",
+  "short_name": "Wisdom",
+  "description": "Ancient Wisdom. Modern Life.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F3EA",
+  "theme_color": "#183B30",
+  "icons": [
+    {
+      "src": "/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
