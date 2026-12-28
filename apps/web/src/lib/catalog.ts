@@ -1,6 +1,7 @@
 import catalog from "@/data/catalog.json";
 import type { Card, ChapterItem, StudySection, WorkItem } from "@/lib/api";
 import type { Lang } from "@/lib/i18n";
+import { interestKeys, rankByInterests } from "@/lib/topics";
 import { applyVisual } from "@/lib/visual";
 
 type Catalog = {
@@ -17,7 +18,15 @@ function langOf(value?: string | null): Lang {
   return value === "ta" || value === "hi" ? value : "en";
 }
 
-export function catalogFeed(mode: string, cursor: string | null, limit: number, lang = "en") {
+export function catalogFeed(mode: string, cursor: string | null, limit: number, lang = "en", interests = "") {
+  const keys = interestKeys(interests);
+  if (mode === "personalized" && keys.length) {
+    const start = cursor && /^\d+$/.test(cursor) ? Number(cursor) : 0;
+    const ordered = rankByInterests(data.cards, keys);
+    const slice = ordered.slice(start, start + limit);
+    const next = start + slice.length < ordered.length ? String(start + slice.length) : null;
+    return { mode, items: slice.map((card) => applyVisual(card, langOf(lang))), next_cursor: next };
+  }
   const start = cursor && /^\d+$/.test(cursor) ? Number(cursor) : 1;
   const ordered = mode === "discovery" ? [...data.cards].reverse() : data.cards;
   const slice =

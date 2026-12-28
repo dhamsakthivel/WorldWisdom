@@ -49,9 +49,19 @@ def feed(
         rows = db.scalars(query.offset(max(start - 1, 0)).limit(limit)).all()
         next_cursor = str(start + len(rows)) if len(rows) == limit else None
     elif mode == "personalized" and interests:
-        query = query.where(Passage.ordinal >= start).order_by(Passage.ordinal)
-        rows = db.scalars(query.limit(limit)).all()
-        next_cursor = str(rows[-1].ordinal + 1) if len(rows) == limit else None
+        from app.models import Chapter
+        from app.topics_feed import interest_keys, rank_passages
+
+        keys = interest_keys(interests)
+        chapters = {row.id: row.number for row in db.scalars(select(Chapter)).all()}
+        ranked = rank_passages(
+            list(db.scalars(query.order_by(Passage.ordinal)).all()),
+            keys,
+            lambda passage: chapters.get(passage.chapter_id),
+        )
+        offset = int(cursor) if cursor and cursor.isdigit() else 0
+        rows = ranked[offset : offset + limit]
+        next_cursor = str(offset + len(rows)) if offset + len(rows) < len(ranked) else None
     else:
         query = query.where(Passage.ordinal >= start).order_by(Passage.ordinal)
         rows = db.scalars(query.limit(limit)).all()

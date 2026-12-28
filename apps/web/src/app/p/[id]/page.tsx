@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ShareActions } from "@/components/ShareActions";
 import { API_URL, assetUrl, type Card } from "@/lib/api";
 import { catalogPassage } from "@/lib/catalog";
 
@@ -44,9 +45,9 @@ export default async function PublicPassagePage({ params }: { params: Promise<{ 
       <h1 className="editorial mt-3 text-4xl leading-tight">{card.headline || card.original_text}</h1>
       {card.simple_meaning?.body && <p className="mt-4 text-lg leading-relaxed">{card.simple_meaning.body}</p>}
       {card.practical_takeaway && <p className="mt-3 text-base text-[var(--ww-sage)]">{card.practical_takeaway}</p>}
-      <p className="tamil mt-6 text-xl leading-snug">{card.original_text}</p>
-      <div className="mt-8 flex gap-3">
-        <Link href={`/study/${card.id}`} className="rounded-full bg-[var(--ww-gold)] px-5 py-3 text-[var(--ww-forest)]">
+      <ShareActions card={card} />
+      <div className="mt-4 flex gap-3">
+        <Link href={`/study/${card.id}`} className="rounded-full border border-[var(--ww-line)] px-5 py-3">
           Deep study
         </Link>
         <Link href="/feed" className="rounded-full border border-[var(--ww-line)] px-5 py-3">

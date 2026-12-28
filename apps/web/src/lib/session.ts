@@ -11,6 +11,7 @@ export type Prefs = {
   onboardingComplete: boolean;
   interests: string[];
   feedMode: "personalized" | "sequential" | "discovery";
+  showOriginalVerse: boolean;
 };
 
 const defaultPrefs: Prefs = {
@@ -19,6 +20,7 @@ const defaultPrefs: Prefs = {
   onboardingComplete: false,
   interests: [],
   feedMode: "sequential",
+  showOriginalVerse: false,
 };
 
 export function readPrefs(): Prefs {

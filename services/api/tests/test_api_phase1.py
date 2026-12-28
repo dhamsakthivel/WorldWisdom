@@ -40,6 +40,15 @@ def test_feed_and_study_and_bookmark_flow():
     assert first["stable_ref"] in share.json()["title"]
 
 
+def test_personalized_feed_prefers_selected_topics():
+    response = client.get("/v1/feed", params={"mode": "personalized", "interests": "interest.calm", "limit": 3, "lang": "en"})
+    assert response.status_code == 200
+    items = response.json()["items"]
+    assert items
+    assert items[0]["id"] in {"tk.0156", "tk.0161", "tk.0291", "tk.0311", "tk.0034"}
+    assert items[0]["headline"]
+
+
 def test_unpublished_catalog_works_have_no_passages():
     works = client.get("/v1/works").json()["items"]
     gita = next(item for item in works if item["slug"] == "bhagavad-gita")

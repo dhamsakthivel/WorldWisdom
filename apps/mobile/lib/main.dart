@@ -300,19 +300,21 @@ class _WisdomCardViewState extends State<WisdomCardView> {
                 Text(card['original_text'] as String, style: const TextStyle(fontFamily: 'NotoSerifTamil', fontSize: 18, height: 1.35)),
               ],
               const SizedBox(height: 12),
-              Wrap(
-                spacing: 8,
-                runSpacing: 8,
+              if (reviewed)
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton(
+                    onPressed: () => setState(() => showOriginal = !showOriginal),
+                    child: Text(showOriginal ? 'Hide original' : 'Original verse'),
+                  ),
+                ),
+              Row(
                 children: [
-                  if (reviewed)
-                    OutlinedButton(
-                      onPressed: () => setState(() => showOriginal = !showOriginal),
-                      child: const Text('Read original'),
-                    ),
-                  FilledButton(onPressed: widget.onBookmark, child: const Text('Bookmark')),
-                  OutlinedButton(onPressed: widget.onStudy, child: const Text('Deep study')),
-                  OutlinedButton(onPressed: widget.onListen, child: const Text('Listen')),
-                  OutlinedButton(onPressed: widget.onShare, child: const Text('Share')),
+                  IconButton(onPressed: widget.onBookmark, icon: const Icon(Icons.bookmark_border), tooltip: 'Bookmark'),
+                  IconButton(onPressed: widget.onListen, icon: const Icon(Icons.volume_up_outlined), tooltip: 'Listen'),
+                  IconButton(onPressed: widget.onShare, icon: const Icon(Icons.ios_share), tooltip: 'Share'),
+                  const Spacer(),
+                  TextButton(onPressed: widget.onStudy, child: const Text('Deep study')),
                 ],
               ),
             ],

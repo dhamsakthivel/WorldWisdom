@@ -12,6 +12,7 @@ export default function FeedPage() {
   const [cursor, setCursor] = useState<string | null>(null);
   const [lang, setLang] = useState<Lang>("en");
   const [mode, setMode] = useState<"personalized" | "sequential" | "discovery">("sequential");
+  const [showOriginalDefault, setShowOriginalDefault] = useState(false);
   const [bookmarks, setBookmarks] = useState<Set<string>>(new Set());
   const [error, setError] = useState("");
   const loading = useRef(false);
@@ -42,14 +43,26 @@ export default function FeedPage() {
     const prefs = readPrefs();
     setLang(prefs.language);
     setMode(prefs.feedMode);
+    setShowOriginalDefault(prefs.showOriginalVerse);
+    document.documentElement.classList.add("feed-lock");
     (async () => {
       const token = await ensureToken();
       const me = await api.me(token);
       const saved = await api.bookmarks(token);
       setBookmarks(new Set(saved.items.map((item) => item.id)));
-      const start = me.progress?.ordinal ? String(me.progress.ordinal) : undefined;
+      const start = prefs.feedMode === "personalized" ? undefined : me.progress?.ordinal ? String(me.progress.ordinal) : undefined;
       await load(start, true);
     })().catch(() => setError("load"));
+    const sync = () => {
+      const next = readPrefs();
+      setLang(next.language);
+      setShowOriginalDefault(next.showOriginalVerse);
+    };
+    window.addEventListener("ww-prefs", sync);
+    return () => {
+      document.documentElement.classList.remove("feed-lock");
+      window.removeEventListener("ww-prefs", sync);
+    };
   }, []);
 
   async function toggleBookmark(card: Card) {
@@ -69,7 +82,7 @@ export default function FeedPage() {
 
   return (
     <AppShell>
-      <div className="sticky top-0 z-10 flex justify-center gap-2 bg-[var(--ww-bg)] px-4 py-3 md:px-8">
+      <div className="flex shrink-0 justify-center gap-2 bg-[var(--ww-bg)] px-4 py-3 md:px-8">
         {(["personalized", "sequential", "discovery"] as const).map((item) => (
           <button
             key={item}
@@ -94,7 +107,7 @@ export default function FeedPage() {
         </div>
       )}
       <div
-        className="h-[calc(100dvh-13.75rem)] snap-y snap-mandatory overflow-y-auto md:h-[calc(100dvh-3.5rem)]"
+        className="feed-scroller min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto overscroll-y-contain"
         onScroll={(event) => {
           const el = event.currentTarget;
           const index = Math.round(el.scrollTop / el.clientHeight);
@@ -109,12 +122,12 @@ export default function FeedPage() {
       >
         {cards.map((card) => (
           <WisdomCard
-            key={card.id}
+            key={`${card.id}-${showOriginalDefault ? "open" : "closed"}`}
             card={card}
             lang={lang}
             bookmarked={bookmarks.has(card.id)}
+            showOriginalDefault={showOriginalDefault}
             onBookmark={() => toggleBookmark(card)}
-            onHelpful={() => ensureToken().then((token) => api.feedback(token, card.id))}
           />
         ))}
       </div>

@@ -34,8 +34,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  const feed = pathname.startsWith("/feed");
+
   return (
-    <div className="min-h-screen md:grid md:grid-cols-[240px_1fr]">
+    <div className={`${feed ? "h-dvh overflow-hidden" : "min-h-screen"} md:grid md:grid-cols-[240px_1fr]`}>
       <aside className="hidden md:sticky md:top-0 md:flex md:h-screen md:flex-col md:gap-6 md:overflow-y-auto md:border-r md:border-[var(--ww-line)] md:bg-[var(--ww-forest)] md:px-6 md:py-8 md:text-[var(--ww-ivory)]">
         <div>
           <p className="editorial text-2xl">World Wisdom</p>
@@ -58,7 +60,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Link href="/settings">Settings</Link>
         </div>
       </aside>
-      <div className="flex min-h-screen flex-col pb-24 md:pb-0">
+      <div className={`flex flex-col pb-24 md:pb-0 ${feed ? "h-dvh overflow-hidden" : "min-h-screen"}`}>
         <div className="flex items-center justify-end gap-4 px-4 py-3 text-sm md:hidden">
           <Link href="/search">{t(lang, "search.placeholder")}</Link>
           <Link href="/bookmarks">{t(lang, "bookmarks.title")}</Link>
