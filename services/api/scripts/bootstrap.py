@@ -6,12 +6,13 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "services" / "api"))
 sys.path.insert(0, str(ROOT / "services" / "content-ingestion"))
 
-from app.db import Base, SessionLocal, engine
+from app.db import Base, SessionLocal, engine, ensure_extensions
 from app import models  # noqa: F401
 from ingestion.pipeline import catalog_unpublished_works, ingest_thirukkural
 
 
 def main() -> None:
+    ensure_extensions()
     Base.metadata.create_all(bind=engine)
     db = SessionLocal()
     try:

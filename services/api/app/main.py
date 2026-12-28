@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from app.config import get_settings
-from app.db import Base, engine
+from app.db import Base, engine, ensure_extensions
 from app.routers import admin, public
 from app import models  # noqa: F401
 
@@ -28,4 +28,5 @@ if assets.exists():
 
 @app.on_event("startup")
 def startup() -> None:
+    ensure_extensions()
     Base.metadata.create_all(bind=engine)
